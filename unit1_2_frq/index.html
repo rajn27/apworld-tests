@@ -88,10 +88,11 @@ textarea.essay{min-height:24rem}
 <p class="kicker">AP World History: Modern · Units 1 &amp; 2 (c. 1200 – c. 1450) · Free-Response Assessment</p>
 <h1>AP World Units 1 &amp; 2 Combined Free-Response Test (4 SAQ · 1 DBQ · 1 LEQ)</h1>
 <p>4 SAQ (12 pts), 1 DBQ (7 pts), 1 LEQ (6 pts). Total 25 raw points. Version v1-2026-12-25.</p>
-<p>Use the section countdown timers below. Toggle <b>Strict Exam Mode</b> to lock a section automatically when its timer reaches 0:00. Progress saves on this device.</p>
+<p>Use the section countdown timers below. Click <b>Pause timer</b> in the top bar anytime to take a break or split the test across days—your answers and remaining time save automatically on this device. Toggle <b>Strict lock at 0:00</b> to lock a section when its timer reaches 0:00.</p>
 </header>
 <div class="bar" role="status">
   <span class="grow"><span id="saved" class="saved">Progress saved on this device</span></span>
+  <button type="button" class="tbtn" id="pause-all" disabled>Timer paused</button>
   <label class="strict-toggle"><input type="checkbox" id="strict-mode"> Strict lock at 0:00</label>
   <span>SAQ: <b id="saqdone">0/12</b></span><span>DBQ: <b id="dbqbar">0</b> words</span><span>LEQ: <b id="leqbar">0</b> words</span>
   <span>Elapsed: <b id="clock">0 min</b></span>
@@ -166,6 +167,11 @@ function renderTimers(){
   });
   var tot=0;Object.keys(st.secSec).forEach(function(k){tot+=st.secSec[k]||0});
   var cl=el("clock");if(cl)cl.textContent=Math.round(tot/60)+" min";
+  var pb=el("pause-all");
+  if(pb){
+    pb.disabled=!activeSec;
+    pb.textContent=activeSec?("Pause "+activeSec.toUpperCase()+" timer"):"Timer paused";
+  }
 }
 function refresh(){
   var c=collect(),un=0;for(var n=1;n<=NQ;n++){if(!c.mcq[n])un++}
@@ -233,6 +239,12 @@ document.addEventListener("click",function(e){
   if(b){var n=b.getAttribute("data-q");document.querySelectorAll('input[name="q'+n+'"]').forEach(function(r){r.checked=false});persist();return}
   var tb=e.target.closest(".tbtn");
   if(tb){var sec=tb.getAttribute("data-sec");activeSec=(activeSec===sec)?null:sec;lastTick=Date.now();renderTimers()}
+});
+if(el("pause-all"))el("pause-all").addEventListener("click",function(){
+  if(activeSec){activeSec=null;save(st);renderTimers();el("saved").textContent="Timer paused & progress saved — safe to close and resume later."}
+});
+document.addEventListener("visibilitychange",function(){
+  if(document.hidden && activeSec){activeSec=null;save(st);renderTimers()}
 });
 el("copy").addEventListener("click",copyAll);
 if(el("email"))el("email").addEventListener("click",emailAll);

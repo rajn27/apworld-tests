@@ -1,0 +1,248 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AP World Units 1 &amp; 2 Combined Free-Response Test (4 SAQ · 1 DBQ · 1 LEQ)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root{--bg:#f6f7f9;--panel:#ffffff;--ink:#1b2430;--muted:#5a6676;--rule:#d5dae2;--accent:#274a7c;--accent-ink:#ffffff;
+--soft:#e6edf7;--src-bg:#f0efe9;--src-ink:#2a2a26;--ok:#1c6b45;--warn:#8a5a00;--warn-bg:#fff3d6;
+--serif:'Source Serif 4',Georgia,'Times New Roman',serif;--sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161c;--panel:#1a2029;--ink:#e6eaf0;--muted:#98a3b3;--rule:#2f3844;
+--accent:#8fb2ea;--accent-ink:#10192a;--soft:#243249;--src-bg:#232620;--src-ink:#e4e3da;--ok:#6cc79a;--warn:#f0c15c;--warn-bg:#3a2f12;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12161c;--panel:#1a2029;--ink:#e6eaf0;--muted:#98a3b3;--rule:#2f3844;
+--accent:#8fb2ea;--accent-ink:#10192a;--soft:#243249;--src-bg:#232620;--src-ink:#e4e3da;--ok:#6cc79a;--warn:#f0c15c;--warn-bg:#3a2f12;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;margin:0;
+padding-block:0 4rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:46rem;margin:0 auto}
+header.top{padding:1.5rem 0 1rem;border-bottom:2px solid var(--ink)}
+header.top .kicker{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0}
+header.top h1{font-family:var(--serif);font-size:1.7rem;line-height:1.2;margin:.2rem 0 .4rem;text-wrap:balance}
+header.top p{margin:.2rem 0;color:var(--muted);font-size:.95rem}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);
+display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;padding:.5rem 0;font-size:.88rem}
+.bar .grow{flex:1;min-width:0}
+.bar b{font-variant-numeric:tabular-nums}
+.saved{color:var(--ok)}
+.timer-warn{background:var(--warn-bg);color:var(--warn);padding:.15rem .5rem;border-radius:4px}
+section.part{margin-top:2rem}
+section.part>h2{font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid var(--rule);padding-bottom:.35rem}
+.setnote{font-size:.85rem;color:var(--muted);margin:1.6rem 0 .4rem;font-weight:600}
+.stim{background:var(--src-bg);color:var(--src-ink);font-family:var(--serif);font-size:1.02rem;line-height:1.6;border:1px solid var(--rule);
+border-radius:4px;padding:.9rem 1.1rem;margin:0 0 .8rem}
+.stim p{margin:.5rem 0}.stim .src{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin-top:.7rem;border-top:1px solid var(--rule);padding-top:.5rem}
+.stim .src-head{font-family:var(--sans);font-weight:700;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin:.8rem 0 .2rem}
+.attr{display:block;font-family:var(--sans);font-size:.82rem;color:var(--muted);margin-top:.3rem}
+.q{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:.9rem 1rem;margin:.7rem 0}
+.q .stem{margin:0 0 .6rem;font-weight:600}
+.q .num{display:inline-block;min-width:2rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.q .tag{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-left:.4rem}
+.opt{display:flex;gap:.6rem;align-items:flex-start;padding:.5rem .6rem;border:1px solid transparent;border-radius:5px;cursor:pointer;margin:.15rem 0}
+.opt:hover{background:var(--soft)}
+.opt input{margin-top:.3rem;accent-color:var(--accent)}
+.opt .l{font-weight:700;min-width:1.1rem}
+.opt:has(input:checked){background:var(--soft);border-color:var(--accent)}
+.opt:focus-within{outline:2px solid var(--accent);outline-offset:1px}
+.clear{font-size:.78rem;background:none;border:none;color:var(--muted);text-decoration:underline;cursor:pointer;padding:.2rem 0;margin-top:.3rem}
+.saq{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:1rem;margin:1rem 0}
+.saq h3{margin:.1rem 0 .6rem;font-size:1.05rem}
+.saq label{display:block;font-weight:600;margin:.9rem 0 .3rem}
+textarea{width:100%;box-sizing:border-box;min-height:5.5rem;font:inherit;line-height:1.45;color:var(--ink);background:var(--bg);
+border:1px solid var(--rule);border-radius:5px;padding:.6rem;resize:vertical}
+textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.hint{font-size:.82rem;color:var(--muted);font-weight:400}
+.tbl-wrap{overflow-x:auto;margin:.4rem 0 .8rem}
+table{border-collapse:collapse;min-width:20rem;width:100%;font-size:.93rem}
+caption{text-align:left;font-weight:600;padding-bottom:.4rem}
+th,td{border:1px solid var(--rule);padding:.4rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.actions{margin-top:2rem;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:1rem}
+button.primary{background:var(--accent);color:var(--accent-ink);border:none;border-radius:5px;padding:.7rem 1.2rem;font:inherit;font-weight:600;cursor:pointer}
+button.primary:focus-visible,button.ghost:focus-visible,.clear:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.ghost{background:none;border:1px solid var(--rule);color:var(--ink);border-radius:5px;padding:.6rem 1rem;font:inherit;cursor:pointer;margin-left:.4rem}
+#out{display:none;margin-top:.8rem}
+#status{margin:.6rem 0 0;font-size:.9rem}
+@media (max-width:480px){header.top h1{font-size:1.4rem}.opt{padding:.5rem .3rem}button.ghost{margin:.4rem 0 0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.prompt{background:var(--soft);border-left:4px solid var(--accent);padding:.8rem 1rem;margin:.8rem 0;font-weight:600;font-size:1.05rem}
+.doc-h{font-family:var(--sans);font-weight:700;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;margin:0 0 .3rem}
+details.rub{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:.6rem 1rem;margin:.8rem 0}
+details.rub summary{cursor:pointer;font-weight:600}
+details.rub ul{margin:.5rem 0 .2rem;padding-left:1.1rem}
+details.rub li{margin:.25rem 0;font-size:.93rem}
+textarea.essay{min-height:24rem}
+.wc{font-size:.85rem;color:var(--muted);margin:.3rem 0 0;font-variant-numeric:tabular-nums}
+
+.statement{font-size:1.02rem;margin:.8rem 0}
+ul.do{margin:.5rem 0 .8rem;padding-left:1.2rem}
+ul.do li{margin:.3rem 0}
+textarea.essay{min-height:24rem}
+.sec-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem}
+.sec-timer{display:inline-flex;align-items:center;gap:.45rem;font-size:.9rem;font-variant-numeric:tabular-nums;background:var(--soft,#e9eef7);padding:.25rem .6rem;border-radius:6px}
+.sec-timer.over{background:#fbe6e1;color:#a8321f;font-weight:700}
+.tbtn{font:600 .8rem/1 var(--sans,system-ui);padding:.3rem .65rem;border:1px solid currentColor;border-radius:4px;background:transparent;color:inherit;cursor:pointer}
+.strict-toggle{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;cursor:pointer}
+.locked{opacity:.65}
+.stim-img{margin:.6rem 0;text-align:center}.stim-img img{max-width:100%;height:auto;border:1px solid var(--line,#d9d7cf);border-radius:4px}.stim-img figcaption{font-size:.82rem;color:var(--muted,#5d6675);margin-top:.3rem}
+</style>
+</head><body><div class="wrap">
+<header class="top">
+<p class="kicker">AP World History: Modern · Units 1 &amp; 2 (c. 1200 – c. 1450) · Free-Response Assessment</p>
+<h1>AP World Units 1 &amp; 2 Combined Free-Response Test (4 SAQ · 1 DBQ · 1 LEQ)</h1>
+<p>4 SAQ (12 pts), 1 DBQ (7 pts), 1 LEQ (6 pts). Total 25 raw points. Version v1-2026-12-25.</p>
+<p>Use the section countdown timers below. Toggle <b>Strict Exam Mode</b> to lock a section automatically when its timer reaches 0:00. Progress saves on this device.</p>
+</header>
+<div class="bar" role="status">
+  <span class="grow"><span id="saved" class="saved">Progress saved on this device</span></span>
+  <label class="strict-toggle"><input type="checkbox" id="strict-mode"> Strict lock at 0:00</label>
+  <span>SAQ: <b id="saqdone">0/12</b></span><span>DBQ: <b id="dbqbar">0</b> words</span><span>LEQ: <b id="leqbar">0</b> words</span>
+  <span>Elapsed: <b id="clock">0 min</b></span>
+</div>
+
+<section class="part" id="sec-saq" data-sec="saq"><div class="sec-head"><h2>Part A · Short Answer (4 questions, 12 points)</h2><div class="sec-timer"><span id="t-saq">50:00</span><button type="button" class="tbtn" data-sec="saq">Start</button></div></div><p class="hint">Each lettered part is worth 1 point. Answer all three parts of each question.</p><div class="saq"><h3>SAQ 1 · Secondary Source: State Centralization in Postclassical Afro-Eurasia (Unit 1)</h3><div class="stim" role="region" aria-label="Source: SAQ 1 · Secondary Source: State Centralization in Postclassical Afro-Eurasia (Unit 1)"><p>Between 1200 and 1450, the Song imperial court in China achieved a degree of administrative standardization that had no close parallel in Western Europe or Japan. Whereas European kings and Japanese shoguns governed through personal oaths of vassalage and decentralized landed fiefs, Song emperors relied on a salaried bureaucracy staffed by men who had passed tiered civil-service examinations rooted in Neo-Confucian texts. Even though military setbacks forced the Song to retreat south of the Huai River and pay tribute to northern steppe states, their bureaucratic apparatus sustained commercial taxation, famine granaries, and internal stability for more than three centuries.</p><div class="src">Adapted from a comparative world-history study of medieval statecraft, 2013 (historical synthesis)</div></div><label for="SAQ1a">(a) Identify ONE claim the author makes about how Song China&#x27;s governance differed from that of Western Europe or Japan between 1200 and 1450.</label><textarea class="ans" id="SAQ1a" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea><label for="SAQ1b">(b) Explain ONE specific piece of historical evidence from East Asia (c. 1200–1450) that supports the author&#x27;s argument about Song administrative capacity or economic stability.</label><textarea class="ans" id="SAQ1b" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea><label for="SAQ1c">(c) Explain ONE limitation of the Song bureaucratic model OR ONE way decentralized feudal polities in Europe or Japan maintained order without a civil-service examination system.</label><textarea class="ans" id="SAQ1c" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea></div><div class="saq"><h3>SAQ 2 · Primary Source: Mongol Administration and Eurasian Connectivity (Unit 2)</h3><div class="stim" role="region" aria-label="Source: SAQ 2 · Primary Source: Mongol Administration and Eurasian Connectivity (Unit 2)"><p>At the court of the Great Khan in Karakorum, I found workshops staffed by silver-smiths from Paris, weavers from northern China, and astronomers from Persia, all brought from distant lands to serve the imperial household. The Khan grants written exemptions from tribute and forced labor to Buddhist monks, Nestorian priests, and Muslim imams alike, provided they pray for the longevity of his reign. Along the great steppe roads, imperial envoys carrying inscribed metal tablets demand fresh horses and rations at every relay station without delay, while merchants from Samarkand and Genoa pass freely under the Khan's protection.</p><div class="src">Adapted from William of Rubruck, Franciscan friar and envoy of King Louis IX of France, Journey to the Eastern Parts of the World, c. 1255</div></div><label for="SAQ2a">(a) Describe the broader historical context that explains why a Western European envoy such as William of Rubruck was able to travel safely to the Mongol capital in the mid-thirteenth century.</label><textarea class="ans" id="SAQ2a" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea><label for="SAQ2b">(b) Explain ONE way Mongol imperial policies shown in the excerpt directly affected cultural or technological exchange across Eurasia between 1200 and 1450.</label><textarea class="ans" id="SAQ2b" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea><label for="SAQ2c">(c) Explain ONE way Mongol rule in a specific successor khanate (Yuan China, the Ilkhanate, or the Golden Horde) had a destructive or politically disruptive impact that contrasts with the orderly scene in the excerpt.</label><textarea class="ans" id="SAQ2c" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea></div><div class="saq"><h3>SAQ 3 · Data Table: Monumental Architecture and Resource Extraction (Unit 1)</h3><div class="stim" role="region" aria-label="Source: SAQ 3 · Data Table: Monumental Architecture and Resource Extraction (Unit 1)"><div class="tbl-wrap"><table><caption>Monumental Architecture, Labor Mobilization, and Environmental Base in Selected States, c. 1200–1450</caption><thead><tr><th>Polity</th><th>Monumental Complex / Infrastructure</th><th>Primary Extraction Method</th><th>Environmental / Economic Base</th></tr></thead><tbody><tr><td>Khmer Empire (SE Asia)</td><td>Angkor Wat &amp; Angkor Thom temples; baray reservoirs</td><td>Corvee labor &amp; temple agrarian dues</td><td>Monsoon-fed hydraulic rice cultivation</td></tr><tr><td>Mexica / Aztec (Mesoamerica)</td><td>Templo Mayor &amp; causeways of Tenochtitlan</td><td>Provincial goods/captive tribute (codices)</td><td>Lake Texcoco chinampa agriculture</td></tr><tr><td>Inca Empire (Andes)</td><td>Cusco stone temples &amp; Qhapaq Nan royal road</td><td>Rotational mit&#x27;a labor (quipu census)</td><td>Highland terrace farming &amp; vertical archipelago</td></tr><tr><td>Great Zimbabwe (Southern Africa)</td><td>Great Enclosure mortarless granite walls</td><td>Cattle wealth &amp; interior gold-trade taxes</td><td>Plateau pastoralism &amp; Swahili gold export</td></tr></tbody></table></div><div class="src">Compiled from archaeological and historical records of postclassical polities, c. 1200–1450</div></div><label for="SAQ3a">(a) Using the table, explain ONE similarity in how rulers across two different regions used monumental architecture or infrastructure to reinforce political authority between 1200 and 1450.</label><textarea class="ans" id="SAQ3a" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea><label for="SAQ3b">(b) Explain ONE specific difference between the resource-extraction system of the Mexica (Aztec) and that of the Inca shown in the table.</label><textarea class="ans" id="SAQ3b" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea><label for="SAQ3c">(c) Choose ONE polity from the table and explain how its environmental adaptation or geographic setting directly enabled the growth of its urban or monumental center.</label><textarea class="ans" id="SAQ3c" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea></div><div class="saq"><h3>SAQ 4 · No Stimulus: Networks of Exchange Across Afro-Eurasia (Unit 2)</h3><label for="SAQ4a">(a) Identify and explain ONE technological or navigational innovation that expanded trade along EITHER the Indian Ocean network OR the Trans-Saharan routes between 1200 and 1450.</label><textarea class="ans" id="SAQ4a" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea><label for="SAQ4b">(b) Explain ONE cultural consequence of expanded interregional connectivity in Afro-Eurasia between 1200 and 1450.</label><textarea class="ans" id="SAQ4b" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea><label for="SAQ4c">(c) Explain ONE environmental or biological consequence of Afro-Eurasian connectivity between 1200 and 1450 and describe its social or economic impact on a specific region.</label><textarea class="ans" id="SAQ4c" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea></div></section>
+<section class="part" id="sec-dbq" data-sec="dbq">
+<div class="sec-head"><h2>Part B · Document-Based Question (7 points)</h2><div class="sec-timer"><span id="t-dbq">60:00</span><button type="button" class="tbtn" data-sec="dbq">Start</button></div></div>
+<p class="hint">Time limit: 60 minutes (including ~15 minutes to read the documents and plan).</p>
+<p class="prompt">Evaluate the extent to which states in Afro-Eurasia and the Americas between c. 1200 and c. 1450 used religious ideology, as opposed to economic and administrative systems, to establish and maintain political legitimacy.</p>
+<details class="rub"><summary>Official AP DBQ rubric summary</summary><ul><li>Respond to the prompt with a historically defensible thesis or claim that establishes a line of reasoning.</li><li>Describe a broader historical context relevant to the prompt.</li><li>Support an argument in response to the prompt using at least four documents.</li><li>Use at least one additional piece of specific historical evidence (beyond that found in the documents) relevant to an argument about the prompt.</li><li>For at least two documents, explain how or why the document&#x27;s point of view, purpose, historical situation, and/or audience is relevant to an argument.</li><li>Demonstrate a complex understanding of a historical development related to the prompt through sophisticated argumentation and/or effective use of evidence.</li></ul></details>
+<div class="stim" role="region" aria-label="Document 1"><p class="doc-h">Document 1</p><p>Let the Board of Rites proclaim throughout the prefectures that Heaven confers the Mandate upon those who cultivate moral virtue and govern in accordance with the Way of the Sages. Therefore, candidates for imperial office shall be tested rigorously on the Four Books and the commentaries of Master Zhu, so that righteous scholars—not hereditary warlords—administer the realm. Yet let prefects also remember that moral governance rests upon full granaries and orderly revenues: oversee the salt and iron monopolies faithfully, inspect the dikes along the Grand Canal, and ensure that commercial transit duties are remitted to the treasury without extortion.</p><div class="src">Southern Song Imperial Secretariat proclamation distributed to provincial prefects, Hangzhou, c. 1220</div></div><div class="stim" role="region" aria-label="Document 2"><p class="doc-h">Document 2</p><p>In the name of God, the Merciful, the Compassionate: the Sultan, Defender of the Faith and Servant of the Two Holy Sanctuaries, hereby endows this perpetual charitable trust (waqf) from the revenues of twelve Delta villages and the customs receipts of the port of Alexandria. Its income shall maintain forty scholars of Sunni jurisprudence, two hundred students, a hospital for the sick poor, and armed escorts guarding the annual pilgrimage caravan to Mecca. Whoever diverts a single dinar from this endowment shall incur the curse of God and the wrath of the Sultan&#x27;s emirs.</p><div class="src">Endowment charter (waqf) issued by the Mamluk Chancery of Sultan Qalawun, Cairo, 1285</div></div><div class="stim" role="region" aria-label="Document 3"><p class="doc-h">Document 3</p><p>Hail to the victorious King, protector of dharma and restorer of the sacred temples! Having defeated hostile armies across the Tungabhadra valley, His Majesty grants the tax-free revenues of thirty irrigated villages and a share of coastal spice-port duties to the great temple of Virupaksha. The temple priests shall perform daily offerings for the prosperity of the kingdom, while temple managers shall loan surplus capital to village councils to repair irrigation tanks and expand rice fields, ensuring abundance for cultivators and merchants alike.</p><div class="src">Royal copper-plate inscription from the Vijayanagara Empire, Deccan Plateau, southern India, c. 1345</div></div><div class="stim" role="region" aria-label="Document 4"><p class="doc-h">Document 4</p><p>Record of obligations owed every eighty days to the lords of Tenochtitlan by the subject towns of the southern valleys: four hundred woven cotton mantles, twenty bins of dried maize, forty jars of honey, ten bags of cochineal dye, and forty war-shields plumed with green feathers. Moreover, during the twenty-day feast of Huitzilopochtli, each province shall deliver designated captives to ascend the Great Temple so that the sun may be nourished and the Fifth Age preserved. Town rulers who fulfill these tallies in peace shall keep their ancestral palaces; those who withhold tribute shall see their temples burned.</p><div class="src">Adapted from a Nahua-Spanish tribute register reconstructing Mexica imperial assessments, Tenochtitlan, c. 1445 (copied c. 1541)</div></div><div class="stim" role="region" aria-label="Document 5"><p class="doc-h">Document 5</p><p>The Sapa Inca, Son of the Sun, rules not by demanding gold coins from the highland ayllu clans, but by ordering every province through the knotted cords (quipu) kept by his inspectors. Each household sends an able-bodied man in rotation for the mit&#x27;a—to farm the fields of the Sun and the Inca, weave army cloth, and maintain the royal highway and its waystations (tambos). Because the Inca fills stone storehouses along every mountain pass with freeze-dried potatoes and maize, no subject starves when frost strikes the highlands, and all peoples revere him as both divine lord and generous father.</p><div class="src">Adapted from an Andean chronicler&#x27;s account of Inca governance (c. 1440s–1530s), written in Peru, 1609</div></div><div class="stim" role="region" aria-label="Document 6"><p class="doc-h">Document 6</p><p>Hear, O peoples of the highlands, how the King of Kings descends in unbroken line from King Solomon of Jerusalem and the Queen of Sheba, guardian of the Ark of the Covenant brought to Aksum. Because God has exalted this Christian throne above the nations, let the nobility obey royal summonses to war against the coastal sultanates, and let every province support the monastic churches carved from living rock. Through the prayers of the bishops and the sword of the Solomonid monarch, the faithful highland realm endures unconquered.</p><div class="src">Adapted from the Kebra Nagast (Glory of Kings), royal Ethiopian chronicle compiled under the Solomonic dynasty, c. 1320</div></div><div class="stim" role="region" aria-label="Document 7"><p class="doc-h">Document 7</p><p>We, King of the Franks by the grace of God, anointed with sacred oil at Reims to defend the Catholic faith and judge our subjects with equity, hereby confirm the charter of liberties granted to the burgesses and craft guilds of our royal towns. In return for the annual hearth tax and commercial tolls paid directly to our royal bailiffs, the townsmen shall be free from the arbitrary seizures of local feudal barons and shall enjoy royal protection along all roads and river fairs. Let every lord know that justice and coinage belong first to the Crown.</p><div class="src">Royal town charter issued by the Chancery of King Louis IX of France, Paris, c. 1260</div></div>
+<label for="DBQ" style="display:block;font-weight:600;margin-top:1.2rem">Your DBQ essay</label>
+<textarea class="ans essay" id="DBQ" placeholder="Type your full DBQ essay here."></textarea>
+<p class="wc" id="DBQwc">0 words</p>
+</section>
+<section class="part" id="sec-leq" data-sec="leq">
+<div class="sec-head"><h2>Part C · Long Essay Question (6 points)</h2><div class="sec-timer"><span id="t-leq">40:00</span><button type="button" class="tbtn" data-sec="leq">Start</button></div></div>
+<p class="hint">Time limit: 40 minutes. May 2027 format (one required prompt with choices within the prompt).</p>
+<p class="statement">Between c. 1200 and c. 1450, the expansion of interregional trade networks—including the Silk Roads, the Indian Ocean basin, and the Trans-Saharan routes—deeply transformed economies, states, and cultures across Afro-Eurasia.</p>
+<p class="prompt">Develop an argument that evaluates the extent to which state policies, as opposed to environmental and technological factors, were the primary driver of expanded interregional exchange across Afro-Eurasia between c. 1200 and c. 1450.</p>
+<p>In your response, analyze specific historical developments from at least TWO different Afro-Eurasian trade networks (such as the Silk Roads, the Indian Ocean network, or the Trans-Saharan routes).</p>
+<p><b>In your response you should do the following:</b></p>
+<ul class="do"><li>Respond to the prompt with a historically defensible thesis or claim that establishes a line of reasoning.</li><li>Describe a broader historical context relevant to the prompt.</li><li>Support an argument in response to the prompt using at least two pieces of specific and relevant evidence.</li><li>Use historical reasoning (e.g., comparison, causation, continuity or change) to frame or structure an argument that addresses the prompt.</li><li>Demonstrate a complex understanding of a historical development related to the prompt through sophisticated argumentation and/or effective use of evidence.</li></ul>
+<details class="rub"><summary>Official AP LEQ rubric summary</summary><ul><li><b>A. Thesis / claim (1 pt).</b> A historically defensible claim that answers the prompt and sets up a line of reasoning (a reason or categories), in one place, in the introduction or conclusion. Restating the prompt earns nothing.</li><li><b>B. Contextualization (1 pt).</b> Describes a broader development before, during or continuing after the period that is relevant to the prompt. A passing phrase or reference is not enough.</li><li><b>C. Evidence (2 pts).</b> 1 point: at least two specific historical examples relevant to the prompt. 2 points: at least two specific examples used to support an argument.</li><li><b>D. Historical reasoning (1 pt).</b> Uses comparison, causation, or continuity and change to frame or structure the argument.</li><li><b>D. Complex understanding (1 pt).</b> Sophisticated argument or effective use of evidence, for example: nuance; multiple causes or effects; both similarity and difference or continuity and change; relevant connections across periods or regions; or at least four pieces of evidence supporting a nuanced argument. It must be more than a phrase.</li></ul></details>
+<label for="LEQ" style="display:block;font-weight:600;margin-top:1.2rem">Your LEQ essay</label>
+<textarea class="ans essay" id="LEQ" placeholder="Type your full LEQ essay here."></textarea>
+<p class="wc" id="LEQwc">0 words</p>
+</section>
+<div class="actions">
+  <p style="margin:0 0 .7rem"><b>When you finish:</b> press <b>Email answers</b> to open a pre-filled email, or press <b>Copy answers</b> and paste them into an email or chat.</p>
+  <button type="button" class="primary" id="copy">Copy answers</button>
+  <button type="button" class="primary" id="email">Email answers</button>
+  <button type="button" class="ghost" id="show">Show answers as text</button>
+  <p id="status" role="status"></p>
+  <textarea id="out" readonly aria-label="Answer text to copy" rows="10"></textarea>
+</div>
+</div>
+<script>
+(function(){
+var KEY="ap_world_unit1_2_frq_v1",TEST="ap_world_unit1_2_frq",VER="v1-2026-12-25",NQ=0,SAQ=["SAQ1", "SAQ2", "SAQ3", "SAQ4"],ESS=["DBQ", "LEQ"],LIMITS={"saq": 50, "dbq": 60, "leq": 40};
+function load(){try{return JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){return {}}}
+function save(s){try{localStorage.setItem(KEY,JSON.stringify(s));return true}catch(e){return false}}
+var st=load();
+if(!st.secSec)st.secSec={};
+if(typeof st.strict!=="boolean")st.strict=false;
+var activeSec=null,lastTick=Date.now();
+function el(i){return document.getElementById(i)}
+function words(t){var m=(t||"").trim().match(/\S+/g);return m?m.length:0}
+function fmt(sec){var neg=sec<0,a=Math.abs(Math.round(sec)),m=Math.floor(a/60),s=a%60;return (neg?"-":"")+m+":"+(s<10?"0":"")+s}
+function collect(){
+  var a={};for(var n=1;n<=NQ;n++){var c=document.querySelector('input[name="q'+n+'"]:checked');a[n]=c?c.value:""}
+  var s={};SAQ.forEach(function(id){["a","b","c"].forEach(function(p){var t=el(id+p);s[id+p]=t?t.value:""})});
+  var e={};ESS.forEach(function(id){var t=el(id);e[id]=t?t.value:""});
+  return {mcq:a,saq:s,essay:e};
+}
+function applyLock(sec,locked){
+  var box=el("sec-"+sec);if(!box)return;
+  box.classList.toggle("locked",locked);
+  box.querySelectorAll("input,textarea,button.clear").forEach(function(ctrl){ctrl.disabled=locked});
+}
+function renderTimers(){
+  Object.keys(LIMITS).forEach(function(sec){
+    var used=st.secSec[sec]||0,lim=LIMITS[sec]*60,rem=lim-used;
+    var span=el("t-"+sec);if(!span)return;
+    span.textContent=fmt(rem);
+    var wrap=span.parentElement;
+    if(wrap)wrap.classList.toggle("over",rem<=0);
+    var btn=document.querySelector('.tbtn[data-sec="'+sec+'"]');
+    if(btn)btn.textContent=(activeSec===sec)?"Pause":(used>0?"Resume":"Start");
+    applyLock(sec, st.strict && rem<=0);
+  });
+  var tot=0;Object.keys(st.secSec).forEach(function(k){tot+=st.secSec[k]||0});
+  var cl=el("clock");if(cl)cl.textContent=Math.round(tot/60)+" min";
+}
+function refresh(){
+  var c=collect(),un=0;for(var n=1;n<=NQ;n++){if(!c.mcq[n])un++}
+  if(el("unans"))el("unans").textContent=un;
+  var done=0,tot=0;for(var k in c.saq){tot++;if(c.saq[k].trim())done++}
+  if(el("saqdone"))el("saqdone").textContent=done+"/"+tot;
+  ESS.forEach(function(id){var w=words(c.essay[id]);if(el(id+"wc"))el(id+"wc").textContent=w+" words";if(el(id.toLowerCase()+"bar"))el(id.toLowerCase()+"bar").textContent=w});
+}
+function persist(){
+  var c=collect();st.mcq=c.mcq;st.saq=c.saq;st.essay=c.essay;
+  var ok=save(st);
+  el("saved").textContent=ok?"Progress saved on this device":"Not saved (storage unavailable). Copy answers before closing.";
+  refresh();
+}
+function restore(){
+  if(st.mcq){for(var n in st.mcq){if(st.mcq[n]){var r=document.querySelector('input[name="q'+n+'"][value="'+st.mcq[n]+'"]');if(r)r.checked=true}}}
+  if(st.saq){for(var k in st.saq){var t=el(k);if(t)t.value=st.saq[k]}}
+  if(st.essay){ESS.forEach(function(id){if(st.essay[id]&&el(id))el(id).value=st.essay[id]})}
+  var stog=el("strict-mode");if(stog)stog.checked=!!st.strict;
+  refresh();renderTimers();
+}
+function block(){
+  var c=collect(),l=[];
+  l.push("TEST: "+TEST+" | VERSION: "+VER);
+  if(NQ>0){var m=[];for(var n=1;n<=NQ;n++){m.push(n+"-"+(c.mcq[n]||"blank"))}l.push("MCQ: "+m.join(", "));}
+  SAQ.forEach(function(id){["a","b","c"].forEach(function(p){l.push(id+p+": "+(c.saq[id+p].trim()||"(blank)").replace(/\n+/g," / "))})});
+  ESS.forEach(function(id){l.push(id+": "+(c.essay[id].trim()||"(blank)"))});
+  var tm=[];Object.keys(LIMITS).forEach(function(sec){tm.push(sec.toUpperCase()+"="+Math.round((st.secSec[sec]||0)/60)+"/"+LIMITS[sec]+"m")});
+  l.push("SECTION_TIME: "+tm.join(", "));
+  return l.join("\n\n");
+}
+function copyAll(){
+  var txt=block(),o=el("out");o.value=txt;o.style.display="block";
+  function fallback(){
+    o.focus();o.select();
+    try{
+      if(document.execCommand("copy")){el("status").textContent="Copied! Paste into an email or chat. Your answers stay visible below.";return}
+    }catch(e){}
+    el("status").textContent="Select the text below and press Ctrl/Cmd+C, then paste into an email or chat.";
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(function(){el("status").textContent="Copied! Paste into an email or chat. Your answers stay visible below."},fallback);
+  }else{fallback()}
+}
+function emailAll(){
+  var txt=block(),o=el("out");o.value=txt;o.style.display="block";
+  var subj=encodeURIComponent(document.title+" — Student Answers");
+  var body=encodeURIComponent(txt);
+  window.location.href="mailto:?subject="+subj+"&body="+body;
+  el("status").textContent="Opening your email app with answers pre-filled. (Full text is also shown below as backup.)";
+}
+document.addEventListener("change",function(e){
+  if(e.target.matches('input[type=radio]')){if(!activeSec)activeSec="mcq";persist()}
+  if(e.target.id==="strict-mode"){st.strict=e.target.checked;save(st);renderTimers()}
+});
+document.addEventListener("input",function(e){
+  if(e.target.matches("textarea.ans")){
+    var sec=e.target.closest("section[data-sec]");
+    if(sec && !activeSec)activeSec=sec.getAttribute("data-sec");
+    persist();
+  }
+});
+document.addEventListener("click",function(e){
+  var b=e.target.closest(".clear");
+  if(b){var n=b.getAttribute("data-q");document.querySelectorAll('input[name="q'+n+'"]').forEach(function(r){r.checked=false});persist();return}
+  var tb=e.target.closest(".tbtn");
+  if(tb){var sec=tb.getAttribute("data-sec");activeSec=(activeSec===sec)?null:sec;lastTick=Date.now();renderTimers()}
+});
+el("copy").addEventListener("click",copyAll);
+if(el("email"))el("email").addEventListener("click",emailAll);
+el("show").addEventListener("click",function(){var o=el("out");o.value=block();o.style.display="block";o.focus();o.select()});
+setInterval(function(){
+  var now=Date.now();
+  if(activeSec){st.secSec[activeSec]=(st.secSec[activeSec]||0)+(now-lastTick)/1000;save(st);renderTimers()}
+  lastTick=now;
+},1000);
+restore();
+})();
+</script>
+</body></html>

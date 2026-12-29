@@ -1,4 +1,4 @@
-<title>AP World Unit 6 Test (25 MCQ · 2 SAQ · 1 DBQ)</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AP World Unit 6 Test (25 MCQ · 2 SAQ · 1 DBQ)</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
 <style>
@@ -71,6 +71,7 @@ details.rub li{margin:.25rem 0;font-size:.93rem}
 textarea.essay{min-height:24rem}
 .wc{font-size:.85rem;color:var(--muted);margin:.3rem 0 0;font-variant-numeric:tabular-nums}
 
+html,body{overscroll-behavior-y:contain}
 .statement{font-size:1.02rem;margin:.8rem 0}
 ul.do{margin:.5rem 0 .8rem;padding-left:1.2rem}
 ul.do li{margin:.3rem 0}
@@ -78,12 +79,14 @@ textarea.essay{min-height:24rem}
 .sec-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem}
 .sec-timer{display:inline-flex;align-items:center;gap:.45rem;font-size:.9rem;font-variant-numeric:tabular-nums;background:var(--soft,#e9eef7);padding:.25rem .6rem;border-radius:6px}
 .sec-timer.over{background:#fbe6e1;color:#a8321f;font-weight:700}
+.bar-timer{display:inline-flex;align-items:center;font-weight:700;font-variant-numeric:tabular-nums;background:var(--soft,#e9eef7);color:var(--accent,#274a7c);padding:.2rem .55rem;border-radius:5px}
+.bar-timer.over{background:#fbe6e1;color:#a8321f}
 .tbtn{font:600 .8rem/1 var(--sans,system-ui);padding:.3rem .65rem;border:1px solid currentColor;border-radius:4px;background:transparent;color:inherit;cursor:pointer}
 .strict-toggle{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;cursor:pointer}
 .locked{opacity:.65}
 .stim-img{margin:.6rem 0;text-align:center}.stim-img img{max-width:100%;height:auto;border:1px solid var(--line,#d9d7cf);border-radius:4px}.stim-img figcaption{font-size:.82rem;color:var(--muted,#5d6675);margin-top:.3rem}
 </style>
-<div class="wrap">
+</head><body><div class="wrap">
 <header class="top">
 <p class="kicker">AP World History: Modern · Unit 6: Consequences of Industrialization (c. 1750 – c. 1900) · Topics 6.1–6.8</p>
 <h1>AP World Unit 6 Test (25 MCQ · 2 SAQ · 1 DBQ)</h1>
@@ -92,6 +95,7 @@ textarea.essay{min-height:24rem}
 </header>
 <div class="bar" role="status">
   <span class="grow"><span id="saved" class="saved">Progress saved on this device</span></span>
+  <span id="bar-timer" class="bar-timer" style="display:none"></span>
   <button type="button" class="tbtn" id="pause-all" disabled>Timer paused</button>
   <label class="strict-toggle"><input type="checkbox" id="strict-mode"> Strict lock at 0:00</label>
   <span>Unanswered MCQ: <b id="unans">25</b></span><span>SAQ: <b id="saqdone">0/6</b></span><span>DBQ: <b id="dbqbar">0</b> words</span>
@@ -127,10 +131,39 @@ function save(s){try{localStorage.setItem(KEY,JSON.stringify(s));return true}cat
 var st=load();
 if(!st.secSec)st.secSec={};
 if(typeof st.strict!=="boolean")st.strict=false;
-var activeSec=null,lastTick=Date.now();
+var activeSec=null,runStart=0,runBase=0,lastSaveAt=0,rafPending=false;
 function el(i){return document.getElementById(i)}
 function words(t){var m=(t||"").trim().match(/\S+/g);return m?m.length:0}
 function fmt(sec){var neg=sec<0,a=Math.abs(Math.round(sec)),m=Math.floor(a/60),s=a%60;return (neg?"-":"")+m+":"+(s<10?"0":"")+s}
+function currentUsed(sec){
+  if(activeSec===sec)return runBase+(Date.now()-runStart)/1000;
+  return st.secSec[sec]||0;
+}
+function syncActive(){
+  if(!activeSec)return;
+  st.secSec[activeSec]=currentUsed(activeSec);
+}
+function startSec(sec){
+  if(!sec||!LIMITS[sec])return;
+  if(activeSec===sec)return;
+  if(activeSec)syncActive();
+  activeSec=sec;
+  runBase=st.secSec[sec]||0;
+  runStart=Date.now();
+  st.runningSec=sec;st.runningStart=runStart;st.runningBase=runBase;
+  lastSaveAt=runStart;
+  save(st);
+  renderTimers();
+}
+function pauseSec(msg){
+  if(activeSec)syncActive();
+  activeSec=null;
+  delete st.runningSec;delete st.runningStart;delete st.runningBase;
+  lastSaveAt=Date.now();
+  save(st);
+  renderTimers();
+  if(msg&&el("saved"))el("saved").textContent=msg;
+}
 function collect(){
   var a={};for(var n=1;n<=NQ;n++){var c=document.querySelector('input[name="q'+n+'"]:checked');a[n]=c?c.value:""}
   var s={};SAQ.forEach(function(id){["a","b","c"].forEach(function(p){var t=el(id+p);s[id+p]=t?t.value:""})});
@@ -143,8 +176,10 @@ function applyLock(sec,locked){
   box.querySelectorAll("input,textarea,button.clear").forEach(function(ctrl){ctrl.disabled=locked});
 }
 function renderTimers(){
+  var tot=0;
   Object.keys(LIMITS).forEach(function(sec){
-    var used=st.secSec[sec]||0,lim=LIMITS[sec]*60,rem=lim-used;
+    var used=currentUsed(sec),lim=LIMITS[sec]*60,rem=lim-used;
+    tot+=used;
     var span=el("t-"+sec);if(!span)return;
     span.textContent=fmt(rem);
     var wrap=span.parentElement;
@@ -153,13 +188,28 @@ function renderTimers(){
     if(btn)btn.textContent=(activeSec===sec)?"Pause":(used>0?"Resume":"Start");
     applyLock(sec, st.strict && rem<=0);
   });
-  var tot=0;Object.keys(st.secSec).forEach(function(k){tot+=st.secSec[k]||0});
+  var bt=el("bar-timer");
+  if(bt){
+    if(activeSec&&LIMITS[activeSec]){
+      var arem=LIMITS[activeSec]*60-currentUsed(activeSec);
+      bt.style.display="inline-flex";
+      bt.textContent=activeSec.toUpperCase()+" "+fmt(arem);
+      bt.classList.toggle("over",arem<=0);
+    }else{
+      bt.style.display="none";
+    }
+  }
   var cl=el("clock");if(cl)cl.textContent=Math.round(tot/60)+" min";
   var pb=el("pause-all");
   if(pb){
     pb.disabled=!activeSec;
     pb.textContent=activeSec?("Pause "+activeSec.toUpperCase()+" timer"):"Timer paused";
   }
+}
+function scheduleRender(){
+  if(!activeSec||rafPending)return;
+  rafPending=true;
+  requestAnimationFrame(function(){rafPending=false;renderTimers()});
 }
 function refresh(){
   var c=collect(),un=0;for(var n=1;n<=NQ;n++){if(!c.mcq[n])un++}
@@ -169,8 +219,10 @@ function refresh(){
   ESS.forEach(function(id){var w=words(c.essay[id]);if(el(id+"wc"))el(id+"wc").textContent=w+" words";if(el(id.toLowerCase()+"bar"))el(id.toLowerCase()+"bar").textContent=w});
 }
 function persist(){
+  if(activeSec)syncActive();
   var c=collect();st.mcq=c.mcq;st.saq=c.saq;st.essay=c.essay;
   var ok=save(st);
+  lastSaveAt=Date.now();
   el("saved").textContent=ok?"Progress saved on this device":"Not saved (storage unavailable). Copy answers before closing.";
   refresh();
 }
@@ -179,9 +231,15 @@ function restore(){
   if(st.saq){for(var k in st.saq){var t=el(k);if(t)t.value=st.saq[k]}}
   if(st.essay){ESS.forEach(function(id){if(st.essay[id]&&el(id))el(id).value=st.essay[id]})}
   var stog=el("strict-mode");if(stog)stog.checked=!!st.strict;
+  if(st.runningSec&&LIMITS[st.runningSec]&&st.runningStart&&(Date.now()-st.runningStart)<30000){
+    activeSec=st.runningSec;runBase=st.runningBase||st.secSec[activeSec]||0;runStart=st.runningStart;
+  }else{
+    delete st.runningSec;delete st.runningStart;delete st.runningBase;
+  }
   refresh();renderTimers();
 }
 function block(){
+  if(activeSec)syncActive();
   var c=collect(),l=[];
   l.push("TEST: "+TEST+" | VERSION: "+VER);
   if(NQ>0){var m=[];for(var n=1;n<=NQ;n++){m.push(n+"-"+(c.mcq[n]||"blank"))}l.push("MCQ: "+m.join(", "));}
@@ -212,36 +270,42 @@ function emailAll(){
   el("status").textContent="Opening your email app with answers pre-filled. (Full text is also shown below as backup.)";
 }
 document.addEventListener("change",function(e){
-  if(e.target.matches('input[type=radio]')){if(!activeSec)activeSec="mcq";persist()}
+  if(e.target.matches('input[type=radio]')){startSec("mcq");persist()}
   if(e.target.id==="strict-mode"){st.strict=e.target.checked;save(st);renderTimers()}
 });
 document.addEventListener("input",function(e){
   if(e.target.matches("textarea.ans")){
     var sec=e.target.closest("section[data-sec]");
-    if(sec && !activeSec)activeSec=sec.getAttribute("data-sec");
+    if(sec)startSec(sec.getAttribute("data-sec"));
     persist();
   }
 });
 document.addEventListener("click",function(e){
   var b=e.target.closest(".clear");
   if(b){var n=b.getAttribute("data-q");document.querySelectorAll('input[name="q'+n+'"]').forEach(function(r){r.checked=false});persist();return}
-  var tb=e.target.closest(".tbtn");
-  if(tb){var sec=tb.getAttribute("data-sec");activeSec=(activeSec===sec)?null:sec;lastTick=Date.now();renderTimers()}
+  var tb=e.target.closest(".tbtn[data-sec]");
+  if(tb){var sec=tb.getAttribute("data-sec");if(activeSec===sec)pauseSec();else startSec(sec)}
 });
 if(el("pause-all"))el("pause-all").addEventListener("click",function(){
-  if(activeSec){activeSec=null;save(st);renderTimers();el("saved").textContent="Timer paused & progress saved — safe to close and resume later."}
+  if(activeSec)pauseSec("Timer paused & progress saved — safe to close and resume later.");
 });
 document.addEventListener("visibilitychange",function(){
-  if(document.hidden && activeSec){activeSec=null;save(st);renderTimers()}
+  if(document.hidden && activeSec)pauseSec();
 });
+window.addEventListener("pagehide",function(){if(activeSec){syncActive();save(st)}});
+window.addEventListener("scroll",scheduleRender,{passive:true});
+window.addEventListener("touchmove",scheduleRender,{passive:true});
 el("copy").addEventListener("click",copyAll);
 if(el("email"))el("email").addEventListener("click",emailAll);
 el("show").addEventListener("click",function(){var o=el("out");o.value=block();o.style.display="block";o.focus();o.select()});
 setInterval(function(){
+  if(!activeSec)return;
+  syncActive();
+  renderTimers();
   var now=Date.now();
-  if(activeSec){st.secSec[activeSec]=(st.secSec[activeSec]||0)+(now-lastTick)/1000;save(st);renderTimers()}
-  lastTick=now;
-},1000);
+  if(now-lastSaveAt>=5000){save(st);lastSaveAt=now}
+},250);
 restore();
 })();
 </script>
+</body></html>

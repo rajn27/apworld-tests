@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit 6 Test — Scorecard &amp; Feedback (35/38)</title>
+<style>
+  :root{
+    --bg:#f8f7f4;--card:#ffffff;--ink:#1b2430;--muted:#5b6472;--line:#e2e0d8;
+    --good:#157347;--goodbg:#e9f7ef;--bad:#b42318;--badbg:#fef2f2;
+    --warn:#b45309;--warnbg:#fffbeb;--accent:#1d4ed8;--soft:#eff6ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:24px 16px 64px}
+  .wrap{max-width:980px;margin:0 auto}
+  header{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 28px;margin-bottom:20px}
+  .kicker{text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;color:var(--accent);font-weight:700;margin:0 0 6px}
+  h1{margin:0 0 8px;font-size:1.75rem;line-height:1.25}
+  h2{margin:0 0 14px;font-size:1.28rem;border-bottom:2px solid var(--line);padding-bottom:8px}
+  h3{margin:18px 0 8px;font-size:1.06rem}
+  .sub{margin:0;color:var(--muted)}
+  .score-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;margin-top:16px}
+  .stat{background:var(--soft);border:1px solid #dbeafe;border-radius:10px;padding:12px 14px}
+  .stat .big{font-size:1.55rem;font-weight:800;color:var(--accent);line-height:1.1}
+  .stat .lbl{font-size:.82rem;color:var(--muted);margin-top:4px}
+  .stat.good{background:var(--goodbg);border-color:#a7e3c1}
+  .stat.good .big{color:var(--good)}
+  .stat.warn{background:var(--warnbg);border-color:#fde68a}
+  .stat.warn .big{color:var(--warn)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 26px;margin-bottom:20px}
+  .badge{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 9px;border-radius:999px;vertical-align:middle;white-space:nowrap}
+  .badge.good{background:var(--good);color:#fff}
+  .badge.bad{background:var(--bad);color:#fff}
+  .badge.warn{background:var(--warn);color:#fff}
+  .badge.info{background:var(--accent);color:#fff}
+  .callout{background:var(--warnbg);border-left:4px solid #d97706;padding:14px 16px;border-radius:6px;margin:14px 0}
+  .callout.blue{background:var(--soft);border-left-color:var(--accent)}
+  .callout.good{background:var(--goodbg);border-left-color:var(--good)}
+  .callout.bad{background:var(--badbg);border-left-color:var(--bad)}
+  .miss-box{border:1px solid #f5c2c7;background:var(--badbg);border-radius:10px;padding:16px 18px;margin:14px 0}
+  .miss-box h3{margin-top:0;color:var(--bad)}
+  .quote{background:#fcfcfa;border-left:3px solid #94a3b8;padding:10px 14px;margin:10px 0;font-size:.94rem;color:#334155;border-radius:0 6px 6px 0}
+  .model{background:var(--goodbg);border-left:3px solid var(--good);padding:10px 14px;margin:10px 0;font-size:.94rem;color:#14532d;border-radius:0 6px 6px 0}
+  .checklist{padding-left:20px;margin:8px 0}
+  .checklist li{margin:7px 0}
+  table{width:100%;border-collapse:collapse;font-size:.91rem;margin-top:10px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f3f2ee;font-weight:700}
+  tr.row-miss td{background:var(--badbg)}
+  tr.row-warn td{background:var(--warnbg)}
+  tr.row-ok td{background:#fff}
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:10px}
+  .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .toc a{font-size:.86rem;font-weight:600;color:var(--accent);text-decoration:none;background:var(--soft);border:1px solid #dbeafe;padding:5px 11px;border-radius:999px}
+  .toc a:hover{background:#dbeafe}
+  .note{font-size:.86rem;color:var(--muted)}
+  code{background:#f1f5f9;padding:1px 5px;border-radius:4px;font-size:.88em}
+  @media print{
+    body{background:#fff;padding:0}
+    .card,header{border-color:#ccc;break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">AP World History: Modern · Unit 6 Test Feedback</p>
+  <h1>Scorecard &amp; Targeted Feedback — 35 / 38 (92.1%)</h1>
+  <p class="sub">Test: <code>ap_world_unit6_quiz25</code> (v1-2026-12-28) · Topics 6.1–6.8 (Consequences of Industrialization, c. 1750–1900) · Graded 2026-12-29 on Official Spring 2024 AP Rubrics</p>
+
+  <div class="score-grid">
+    <div class="stat good">
+      <div class="big">35 / 38</div>
+      <div class="lbl">Total Raw Score (92.1%)</div>
+    </div>
+    <div class="stat good">
+      <div class="big">25 / 25</div>
+      <div class="lbl">MCQ (100%) · 15/25 min</div>
+    </div>
+    <div class="stat warn">
+      <div class="big">5 / 6</div>
+      <div class="lbl">SAQ (83.3%) · 13/25 min</div>
+    </div>
+    <div class="stat warn">
+      <div class="big">5 / 7</div>
+      <div class="lbl">DBQ (71.4%) · 43/60 min</div>
+    </div>
+  </div>
+
+  <div class="callout good">
+    <b>Dominant MCQ sweep — 25/25 in just 15 minutes!</b> You cleared every topic (6.1–6.8), every skill, and all <b>14/14 Demanding</b> items with 10 minutes left over—and finished the entire exam in <b>71 / 110 minutes</b> (39 minutes spare!). All <b>3 points lost</b> were writing/rubric execution issues you can fix immediately using those spare minutes: <b>SAQ 2a</b> (not citing table details when asked <i>"Using the table"</i> — repeat habit from Unit 5!), <b>DBQ Sourcing</b> (1 of 2 credited — Doc 1 too generic, Doc 3 repeated document text), and <b>DBQ Complexity</b> (Doc 7 paragraph summarized the counter-example without contrasting it against Docs 1 &amp; 4).
+  </div>
+
+  <nav class="toc">
+    <a href="#scorecard">1. Scorecard Tables</a>
+    <a href="#progress">2. Progress vs. Units 3–5</a>
+    <a href="#saq">3. SAQ Review (5/6)</a>
+    <a href="#dbq">4. DBQ Row Review (5/7)</a>
+    <a href="#docs">5. DBQ Document Audit</a>
+    <a href="#fixplan">6. Weak Spots &amp; Fix Plan</a>
+  </nav>
+</header>
+
+<!-- 1. SCORECARD -->
+<section class="card" id="scorecard">
+  <h2>1. Scorecard Breakdown</h2>
+
+  <h3>Section Summary</h3>
+  <table>
+    <thead><tr><th>Section</th><th>Score</th><th>%</th><th>Time Used</th><th>Points Lost</th></tr></thead>
+    <tbody>
+      <tr class="row-ok"><td><b>Part A · MCQ</b> (25 items)</td><td><b>25 / 25</b></td><td>100.0%</td><td>15 / 25 min</td><td>None (0 misses — 14/14 Demanding!)</td></tr>
+      <tr class="row-warn"><td><b>Part B · SAQ</b> (2 questions, 6 parts)</td><td><b>5 / 6</b></td><td>83.3%</td><td>13 / 25 min</td><td>SAQ 2a (0/1 — unanchored to table details)</td></tr>
+      <tr class="row-warn"><td><b>Part C · Unit 6 DBQ</b> (7 docs, Spring 2024 rubric)</td><td><b>5 / 7</b></td><td>71.4%</td><td>43 / 60 min</td><td>Sourcing (0/1) &amp; Complexity (0/1)</td></tr>
+      <tr><td><b>Total</b></td><td><b>35 / 38</b></td><td><b>92.1%</b></td><td><b>71 / 110 min</b></td><td><b>3 points total</b></td></tr>
+    </tbody>
+  </table>
+  <p class="note">Scores reflect raw points on this practice test and do not predict an official AP 1–5 exam score.</p>
+
+  <div class="grid2">
+    <div>
+      <h3>MCQ by Topic</h3>
+      <table>
+        <thead><tr><th>Topic</th><th>Score</th><th>%</th></tr></thead>
+        <tbody>
+          <tr class="row-ok"><td>6.1 Rationales for Imperialism</td><td>3 / 3</td><td>100%</td></tr>
+          <tr class="row-ok"><td>6.2 State Expansion</td><td>4 / 4</td><td>100%</td></tr>
+          <tr class="row-ok"><td>6.3 Indigenous Responses</td><td>3 / 3</td><td>100%</td></tr>
+          <tr class="row-ok"><td>6.4 Global Economic Development</td><td>3 / 3</td><td>100%</td></tr>
+          <tr class="row-ok"><td>6.5 Economic Imperialism</td><td>4 / 4</td><td>100%</td></tr>
+          <tr class="row-ok"><td>6.6 Causes of Migration</td><td>3 / 3</td><td>100%</td></tr>
+          <tr class="row-ok"><td>6.7 Effects of Migration</td><td>3 / 3</td><td>100%</td></tr>
+          <tr class="row-ok"><td>6.8 Causation in the Imperial Age</td><td>2 / 2</td><td>100%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h3>MCQ by Skill &amp; Difficulty</h3>
+      <table>
+        <thead><tr><th>Skill</th><th>Score</th><th>%</th></tr></thead>
+        <tbody>
+          <tr class="row-ok"><td>Causation</td><td>11 / 11</td><td>100%</td></tr>
+          <tr class="row-ok"><td>Comparison</td><td>9 / 9</td><td>100%</td></tr>
+          <tr class="row-ok"><td>Continuity &amp; Change (CCOT)</td><td>2 / 2</td><td>100%</td></tr>
+          <tr class="row-ok"><td>Contextualization</td><td>2 / 2</td><td>100%</td></tr>
+          <tr class="row-ok"><td>Sourcing</td><td>1 / 1</td><td>100%</td></tr>
+        </tbody>
+      </table>
+      <table style="margin-top:12px">
+        <thead><tr><th>Difficulty</th><th>Score</th><th>%</th></tr></thead>
+        <tbody>
+          <tr class="row-ok"><td>Foundational (F)</td><td>2 / 2</td><td>100%</td></tr>
+          <tr class="row-ok"><td>Moderate (M)</td><td>9 / 9</td><td>100%</td></tr>
+          <tr class="row-ok"><td>Demanding (D)</td><td>14 / 14</td><td>100%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 2. PROGRESS -->
+<section class="card" id="progress">
+  <h2>2. Trend Across Units 3–6</h2>
+  <table>
+    <thead><tr><th>Section</th><th>Unit 3 Quiz</th><th>Unit 4 Test</th><th>Unit 5 Review</th><th>Unit 6 Test</th><th>Signal</th></tr></thead>
+    <tbody>
+      <tr class="row-ok">
+        <td><b>MCQ</b></td>
+        <td>24 / 25 (96%)<br><span class="note">18m</span></td>
+        <td>25 / 25 (100%)<br><span class="note">19m</span></td>
+        <td>29 / 30 (96.7%)<br><span class="note">25m</span></td>
+        <td><b>25 / 25 (100%)</b><br><span class="note">15/25m</span></td>
+        <td>Rock-solid mastery (103/105 = 98.1% combined!).</td>
+      </tr>
+      <tr class="row-warn">
+        <td><b>SAQ</b></td>
+        <td>6 / 6 (100%)<br><span class="note">19m</span></td>
+        <td>6 / 6 (100%)<br><span class="note">19m</span></td>
+        <td>5 / 6 (83.3%)<br><span class="note">19m</span></td>
+        <td><b>5 / 6 (83.3%)</b><br><span class="note">13/25m</span></td>
+        <td><b>Repeat pattern:</b> Both lost SAQ points (Unit 5 2a &amp; Unit 6 2a) were <i>"Using the table"</i> prompts!</td>
+      </tr>
+      <tr class="row-warn">
+        <td><b>DBQ</b></td>
+        <td>6 / 7 (85.7%)<br><span class="note">48m · lost EBD</span></td>
+        <td>6 / 7 (85.7%)<br><span class="note">54m · lost Comp.</span></td>
+        <td>—<br><span class="note">(LEQ 6/6)</span></td>
+        <td><b>5 / 7 (71.4%)</b><br><span class="note">43/60m · lost Src &amp; Comp.</span></td>
+        <td>Finished <b>17 min early</b> — slowing down 10 min on DBQ unlocks both Sourcing &amp; Complexity!</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 3. SAQ REVIEW -->
+<section class="card" id="saq">
+  <h2>3. Short-Answer Questions (5 / 6)</h2>
+  <p class="note">5 of 6 parts earned full credit. One missed point (SAQ 2a — strict rubric standard matching Unit 5 SAQ 2a) plus quick precision notes so every response is bulletproof on exam day.</p>
+
+  <table>
+    <thead><tr><th>Part</th><th>Score</th><th>Assessment &amp; Coaching Notes</th></tr></thead>
+    <tbody>
+      <tr class="row-ok">
+        <td><b>SAQ 1a</b><br><span class="note">Author's claim (6.1)</span></td>
+        <td><span class="badge good">1 / 1</span></td>
+        <td><b>Earned 1/1:</b> Accurately identifies the author's claim that steam gunboats and rifles made it easier to expand into the interiors of Africa and Asia.<br>
+        <b>Precision tip:</b> Replace the typo <i>"imperial parents"</i> with <i>"imperial powers"</i> (or European powers) and name the exact tech from the passage (<i>shallow-draft steam gunboats, breech-loading rifles, Maxim gun, quinine</i>).</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>SAQ 1b</b><br><span class="note">Imperial expansion (6.2)</span></td>
+        <td><span class="badge good">1 / 1</span></td>
+        <td><b>Earned 1/1:</b> Names a specific empire (Britain), method (settler colonies), examples (Australia and New Zealand), and explains how they relieved population pressure by creating neo-European societies.<br>
+        <b>Precision tip:</b> Add one phrase tying this explicitly to <i>imperial control</i> (e.g., British penal colony at Botany Bay in 1788 / displacing Aboriginal Australians or signing the 1840 Treaty of Waitangi with the Māori) and tighten grammar (<i>"for their overflowing population to go"</i>).</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>SAQ 1c</b><br><span class="note">Indigenous resistance (6.3)</span></td>
+        <td><span class="badge good">1 / 1</span></td>
+        <td><b>Strong 1/1:</b> Textbook-accurate <b>Xhosa Cattle-Killing Movement</b> (1856–1857) — explains the sick cattle, the prophecy of healthy cattle returning, and the tragic outcome (starvation enabling British takeover).<br>
+        <b>Polish tip:</b> Use <i>"spiritual renewal/resistance"</i> instead of <i>"spiritual relations"</i> and name <b>Nongqawuse</b> if you remember it.</td>
+      </tr>
+      <tr class="row-miss">
+        <td><b>SAQ 2a</b><br><span class="note">Table migration driver (6.6)</span></td>
+        <td><span class="badge bad">0 / 1</span></td>
+        <td><b>Borderline miss (strict 0/1) — did not anchor to the table.</b> The prompt asked: <i>"<b>Using the table</b>, explain ONE economic or demographic factor that drove global migration between 1830 and 1900."</i> While the <b>Irish Potato Famine</b> is a valid push factor for Ireland, the only word taken from the table was <i>"Irish"</i>—you wrote migrants moved <i>"to other places"</i> instead of citing any destination or work sector listed in the table (<b>United States, Canada, Argentina, Brazil; urban factories, railroads, Pampas seasonal harvests</b>). Because this repeats the exact habit that cost Unit 5 SAQ 2a, grade strictly so you break the habit before the final and AP exam!</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>SAQ 2b</b><br><span class="note">Host-society reaction (6.7)</span></td>
+        <td><span class="badge good">1 / 1</span></td>
+        <td><b>Strong 1/1:</b> Accurately explains nativist backlash leading to legal exclusion of Asian migrants, citing the <b>Chinese Exclusion Act (1882)</b> and Australia's restriction policy.<br>
+        <b>Naming &amp; date tip:</b> Say <b>White Australia Policy</b> (passed as the <i>Immigration Restriction Act of 1901</i>) rather than <i>"White Australia Act"</i>, and include the year <b>1882</b> on the Chinese Exclusion Act.</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>SAQ 2c</b><br><span class="note">Home-society effect (6.7)</span></td>
+        <td><span class="badge good">1 / 1</span></td>
+        <td><b>Earned 1/1:</b> Directly answers for <i>home societies</i> and accurately explains the core CED 6.7 gender shift: because most migrants were men seeking labor, women left behind stepped into expanded household and economic roles.<br>
+        <b>Polish tip:</b> Add a concrete detail like <i>managing family farms and remittances</i> (and name one origin region such as Ireland, southern Italy, India, or China).</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="miss-box">
+    <h3>Fix Highlight — SAQ 2a ("Using the table..." Rule)</h3>
+    <div class="quote"><b>What you wrote:</b> "One economic factor that drove Irish migration between 1830 and 1900 was the result of the Irish Potato Famine. As a result of crop failure in Ireland, the Irish economy declined and many Irish people migrated to other places."</div>
+    <div class="model"><b>Model 1/1 version (anchors directly in 2 table columns):</b> "<b>According to the table,</b> migrants from <b>Ireland</b> traveled to the <b>United States and Canada</b> to work in <b>urban factories and railroads</b>. This flow was driven by the <b>Irish Potato Famine (1845–1852)</b>, which caused widespread crop failure, starvation, and rural poverty—pushing Irish laborers to seek industrial wage jobs across the Atlantic."</div>
+    <p class="note" style="margin:6px 0 0"><b>Rule of thumb:</b> Whenever an SAQ says <i>"Using the table/source,"</i> your <b>very first sentence</b> must copy at least <b>two specific facts</b> from the table/source (e.g., an origin + a destination/work sector).</p>
+  </div>
+</section>
+
+<!-- 4. DBQ ROW REVIEW -->
+<section class="card" id="dbq">
+  <h2>4. Unit 6 DBQ — Official Spring 2024 Rubric Review (5 / 7)</h2>
+  <p class="note">Prompt: <i>Evaluate the extent to which industrial capitalism and imperial expansion transformed local economies in Asia, Africa, and Latin America between c. 1750 and c. 1900.</i> · Time: <b>43 / 60 min</b> (17 min spare!)</p>
+
+  <table>
+    <thead><tr><th>Rubric Row</th><th>Score</th><th>Strict AP Reader Justification</th></tr></thead>
+    <tbody>
+      <tr class="row-ok">
+        <td><b>Thesis / Claim</b><br><span class="note">1 pt</span></td>
+        <td><span class="badge good">1 / 1</span></td>
+        <td><b>Earned 1/1.</b> Establishes a defensible claim with a clear two-part line of reasoning: turning regions into <i>export economies</i> and making them <i>dependent on the mother country</i> (matching Body 1 &amp; Body 2).<br>
+        <b>Polish tip:</b> Fix the sentence fragment (<i>"The extent to which ... by turning..."</i>) and add a degree word + Doc 7 caveat: <i>"<b>Although</b> local merchants and industrialists preserved pockets of autonomy, industrial capitalism and imperialism <b>overwhelmingly</b> transformed local economies by..."</i></td>
+      </tr>
+      <tr class="row-warn">
+        <td><b>Contextualization</b><br><span class="note">1 pt</span></td>
+        <td><span class="badge good">1 / 1</span></td>
+        <td><b>Borderline 1/1 (earned, but tighten!).</b> Your opening explains the broader causal chain: industrialization in Europe, the U.S., and Japan → demand for raw materials and new markets → colonization to create closed markets benefiting the imperial parent.<br>
+        <b>Fix these two risks:</b> (1) Change <i>"<b>Before</b> c. 1750 and c. 1900"</i> to <i>"<b>Between</b> c. 1750 and c. 1900"</i> (industrialization did not occur before 1750). (2) Drop in 2–3 concrete anchors—e.g., <i>First &amp; Second Industrial Revolutions, steamships/railroads/Suez Canal (1869), or Berlin Conference / Scramble for Africa (1884–85)</i>—so a strict grader never calls it too vague.</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>Evidence from Docs</b><br><span class="note">2 pts (4+ supporting)</span></td>
+        <td><span class="badge good">2 / 2</span></td>
+        <td><b>Earned 2/2.</b> You referenced <b>all 7 documents</b> and accurately used <b>5 documents (Docs 1, 3, 4, 6, 7)</b> to support an argument (exceeding the 4-doc threshold).<br>
+        <b>Watch imprecisions</b> on Doc 2 (verb swap: Britain <i>exported/smuggled</i> opium, not China "dependent on importing" it) and Doc 5 (rails drove <i>raw-material exports</i>, NOT domestic industrialization). See full audit table in Section 5.</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>Evidence Beyond Docs</b><br><span class="note">1 pt</span></td>
+        <td><span class="badge good">1 / 1</span></td>
+        <td><b>Strong 1/1.</b> You actually supplied <b>two</b> valid, distinct pieces of outside evidence (both separate from Contextualization):<br>
+        • <b>United Fruit Company / banana republics (Costa Rica)</b> — explains how U.S. economic imperialism reorganized local economies around fruit exports.<br>
+        • <b>First Opium War &amp; Treaty of Nanjing (1842)</b> — explains Britain's trade imbalance, opium production in India, and unequal treaty terms.</td>
+      </tr>
+      <tr class="row-miss">
+        <td><b>Sourcing / HIPP</b><br><span class="note">1 pt (2+ docs)</span></td>
+        <td><span class="badge bad">0 / 1</span></td>
+        <td><b>Missed (1 of 2 required credited).</b> You attempted sourcing on 3 docs, and attempted <i>zero</i> on Docs 4, 5, 6, and 7:<br>
+        • <b>Doc 1 — ❌ Not credited:</b> <i>"based on the point of view of someone in India, they point out many of the problems..."</i> is too generic. It never names <b>displaced Bengali weavers</b> or their <b>purpose</b> (petitioning the EIC Board of Trade for tariff relief).<br>
+        • <b>Doc 3 — ❌ Not credited:</b> Summarizing the <i>U.S. Civil War</i> repeats information already written inside Doc 3 itself (and saying <i>"Britain found another state"</i> misreads the text—U.S. cotton <i>returned</i> after 1865!). True sourcing analyzes the <b>1878 Dual Control debt crisis</b> and the <b>Egyptian civil administrator's disillusionment</b>.<br>
+        • <b>Doc 2 — ✅ Credited (#1):</b> Explaining Britain's trade imbalance with Qing China, Indian opium sales, and the Qing ban provides solid <b>Historical Situation</b> for Lin Zexu's 1839 warning (note: keep the post-1839 <i>Treaty of Nanjing (1842)</i> framed as an aftermath/EBD rather than pre-1839 context).</td>
+      </tr>
+      <tr class="row-miss">
+        <td><b>Complexity</b><br><span class="note">1 pt</span></td>
+        <td><span class="badge bad">0 / 1</span></td>
+        <td><b>Missed — close, but underdeveloped!</b> Your final paragraph on <b>Doc 7</b> is the exact right <i>move</i> (qualifying your thesis with local agency). However, it is only 4 sentences summarizing Doc 7 in isolation—it does not <b>contrast</b> Doc 7 against specific transformed cases (like Doc 1's deindustrialized weavers or Doc 4's coerced Congo rubber quotas), does not explain <b>why</b> outcomes differed (formal colonies vs. informal imperialism, urban Parsi capital vs. forced forest extraction), and does not connect back to a nuanced thesis.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="grid2" style="margin-top:16px">
+    <div class="model">
+      <b>Ready-to-Use HIPP Upgrades (pick any 2–3!):</b><br>
+      <ul style="margin:6px 0 0;padding-left:18px">
+        <li><b>Doc 1 (Purpose/POV):</b> Because the authors are <i>displaced Bengali weavers petitioning the EIC Board of Trade for tariff relief</i>, they foreground the human devastation of asymmetrical British customs duties to persuade officials to protect handloom livelihoods.</li>
+        <li><b>Doc 3 (Historical Situation/POV):</b> Writing in <i>1878 under joint British-French financial supervision (Dual Control)</i>, an Egyptian administrator frames the cotton boom critically—reflecting disillusionment with foreign-financed modernization once debt crushed local peasants.</li>
+        <li><b>Doc 4 (Audience/Purpose):</b> As a <i>Protestant missionary reporting to Western humanitarian and religious readers</i>, the author vividly highlights hostage-taking and hunger to generate moral outrage in Europe against Leopold II's Congo regime.</li>
+        <li><b>Doc 6 (POV/Audience):</b> Writing for <i>educated commercial readers in Buenos Aires</i>, the editorial balances pride in elite landowning fortunes against anxiety that national budgets swing with Liverpool grain prices and displace traditional gauchos.</li>
+      </ul>
+    </div>
+    <div class="callout blue" style="margin:10px 0">
+      <b>How to Turn Your Doc 7 Paragraph into Complexity (1/1):</b><br>
+      Add 3–4 analytical sentences right after your Doc 7 summary:
+      <ol style="margin:6px 0 0;padding-left:18px">
+        <li><b>Compare across regions/systems:</b> Contrast <i>coerced extraction</i> in Leopold's Congo (Doc 4) and <i>deindustrialization</i> in Bengal (Doc 1) against <i>Bombay's Tata mills</i> and <i>Yoruba/Igbo smallholders</i> (Doc 7).</li>
+        <li><b>Compare formal vs. informal imperialism:</b> Note how <i>formal colonies</i> (India, Congo) saw direct tariff/quota enforcement, while <i>informal economic empires</i> (Qing China, Egypt, Argentina) operated through unequal trade, debt, and foreign capital.</li>
+        <li><b>Link back to your thesis:</b> Conclude that industrial capitalism transformed economies <i>unevenly</i>—overwhelmingly favoring imperial cores while still leaving narrow niches for local elites and smallholders.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 5. DOCUMENT AUDIT -->
+<section class="card" id="docs">
+  <h2>5. DBQ Document-by-Document Audit (All 7 Docs Used)</h2>
+  <table>
+    <thead><tr><th>Doc</th><th>Used Correctly?</th><th>HIPP Sourcing</th><th>Feedback &amp; Precision Notes</th></tr></thead>
+    <tbody>
+      <tr class="row-ok">
+        <td><b>Doc 1</b><br><span class="note">Bengali weavers, 1823</span></td>
+        <td><span class="badge good">Yes</span></td>
+        <td><span class="badge bad">No</span></td>
+        <td>Accurate argument link (cotton exports &amp; weavers pushed out). Also note <i>indigo</i>, <i>Lancashire steam mills</i>, and <i>London customs tariffs</i>. Sourcing said only "someone in India"—name weavers + petition purpose next time.</td>
+      </tr>
+      <tr class="row-warn">
+        <td><b>Doc 2</b><br><span class="note">Lin Zexu, 1839</span></td>
+        <td><span class="badge warn">Imprecise</span></td>
+        <td><span class="badge good">Yes (#1)</span></td>
+        <td><b>Fix phrasing:</b> China was <i>not</i> "dependent on Britain importing opium." Britain <b>exported/smuggled</b> Bengal opium <i>into</i> China to reverse its trade deficit, draining <b>silver</b> and hurting peasant copper-cash tax payments. Good Historical Situation sourcing (keep 1842 Treaty of Nanjing separate as post-1839 aftermath/EBD).</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>Doc 3</b><br><span class="note">Cairo admin, 1878</span></td>
+        <td><span class="badge good">Yes</span></td>
+        <td><span class="badge bad">No</span></td>
+        <td>Strong link between cotton boom and dependency (fix typo <i>"into an that"</i>). Note: prices fell because <b>U.S. cotton returned after 1865</b>—not because Britain "found another state." Add <i>Dual Control / European bondholders</i> for true HIPP.</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>Doc 4</b><br><span class="note">Missionary, Congo 1896</span></td>
+        <td><span class="badge good">Yes</span></td>
+        <td><span class="badge warn">Skipped</span></td>
+        <td>Accurate (King Leopold II, brutal rubber quotas benefiting Belgium). Mention <i>Force Publique hostage-taking</i> and <i>loss of cassava/fishing subsistence</i>; easy HIPP win via missionary's Western humanitarian audience!</td>
+      </tr>
+      <tr class="row-warn">
+        <td><b>Doc 5</b><br><span class="note">Rail mileage table</span></td>
+        <td><span class="badge warn">Misread</span></td>
+        <td><span class="badge warn">Skipped</span></td>
+        <td><b>Careful!</b> Doc 5 does <i>not</i> show these regions "industrializing"—it shows foreign-financed rails built specifically to haul <b>raw-material exports</b> (India 0 → 24,750 mi; Argentina 0 → 10,300 mi; Egypt 0 → 1,400 mi; Malaya 0 → 250 mi). Always cite at least 2 table numbers!</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>Doc 6</b><br><span class="note">Buenos Aires, 1888</span></td>
+        <td><span class="badge good">Yes</span></td>
+        <td><span class="badge warn">Skipped</span></td>
+        <td>Connects Argentine budgets to British markets. Sharpen two details: Doc 6 names the <b>Liverpool exchange</b> (grain prices), and says landowning elites gained <i>huge fortunes</i> (not "a slight gain") while <b>gauchos</b> were pushed into wage labor.</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>Doc 7</b><br><span class="note">Bombay &amp; Lagos, 1894</span></td>
+        <td><span class="badge good">Yes</span></td>
+        <td><span class="badge warn">Skipped</span></td>
+        <td>Strong counter-argument use. Two quick fixes: (1) Distinguish <b>Bombay/Indian industrialists (Parsi/Tata)</b> from <b>southern Nigerian (Yoruba/Igbo) smallholders</b>. (2) Paraphrase the opening line—<i>"Even though European ships exported raw materials..."</i> mirrors Doc 7 too closely.</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 6. FIX PLAN -->
+<section class="card" id="fixplan">
+  <h2>6. Weak Spots &amp; High-ROI Fix Plan (Target: 38/38 &amp; 7/7 DBQ)</h2>
+  <p>Your content knowledge is <b>exceptional</b> (<b>25/25 MCQ in 15 min</b>, <b>14/14 Demanding</b>). Every single point you lost came from <b>writing habits</b>—and you finished with <b>39 minutes to spare</b>! Spend 10–12 of those minutes using this checklist on Unit 7 onward:</p>
+
+  <ol class="checklist">
+    <li><b>Kill the "Using the table" SAQ leak (lost Unit 5 SAQ 2a &amp; Unit 6 SAQ 2a):</b> Underline every stimulus command (<i>"Using the table," "According to the excerpt," "In the graph"</i>). Start sentence 1 with <i>"According to the table, [entity] went to [column B] for [column C]..."</i> — never cite only a country name + outside knowledge.</li>
+    <li><b>Attempt HIPP on 4 docs so 2–3 always stick (turns 0/1 → 1/1):</b> Never write <i>"from the point of view of someone in [country]"</i> and never paraphrase facts already inside the document body (like the Civil War in Doc 3). Instead use the 3-step template: <b>[Exact Author/Date/Situation] + [Why they care/Who they wrote for] + [How that shapes your argument].</b></li>
+    <li><b>Upgrade your DBQ counter-paragraph into guaranteed Complexity (turns 0/1 → 1/1):</b> Whenever you save a nuance document like Doc 7 for the end, spend 4 extra minutes contrasting it explicitly against 2 opposite documents (Doc 1 &amp; Doc 4), naming the structural difference (<i>formal colony vs. informal empire</i> or <i>elite capital vs. coerced labor</i>), and echoing the nuance in your thesis with an <i>"Although..."</i> clause.</li>
+    <li><b>Proofread 3 minutes at the end (you had 39 min left!):</b> Catch wording flips before submitting:
+      <i>"Before c. 1750 and c. 1900"</i> → <i>"Between..."</i> ·
+      <i>"imperial parents"</i> → <i>"imperial powers"</i> ·
+      <i>"China dependent on Britain importing opium"</i> → <i>"Britain smuggled opium into China, draining silver"</i> ·
+      <i>"industrializing"</i> (Doc 5) → <i>"expanding export railroads"</i> ·
+      <i>"White Australia Act"</i> → <i>"White Australia Policy (1901)"</i>.</li>
+  </ol>
+
+  <div class="callout good">
+    <b>Next test game plan (Unit 7 / Whole-Book Review):</b> Keep your blazing MCQ accuracy, slow SAQ stimulus parts down by <b>1 extra minute</b> to pull 2 concrete table/source facts, and take the full <b>55–58 minutes on DBQ</b> (planning 4 HIPP moves + a comparative Complexity paragraph + 3-minute proofread). You are right on the doorstep of <b>7/7 DBQs and 98–100% totals</b>!
+  </div>
+</section>
+
+</div>
+</body>
+</html>

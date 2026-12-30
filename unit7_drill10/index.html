@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AP World Unit 7 Targeted Drill (5 MCQ · 1 Table SAQ · 1 DBQ HIPP/Complexity)</title>
+<style>
+:root{--bg:#f6f7f9;--panel:#ffffff;--ink:#1b2430;--muted:#5a6676;--rule:#d5dae2;--accent:#274a7c;--accent-ink:#ffffff;
+--soft:#e6edf7;--src-bg:#f0efe9;--src-ink:#2a2a26;--ok:#1c6b45;--warn:#8a5a00;--warn-bg:#fff3d6;
+--serif:'Source Serif 4',Georgia,'Times New Roman',serif;--sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161c;--panel:#1a2029;--ink:#e6eaf0;--muted:#98a3b3;--rule:#2f3844;
+--accent:#8fb2ea;--accent-ink:#10192a;--soft:#243249;--src-bg:#232620;--src-ink:#e4e3da;--ok:#6cc79a;--warn:#f0c15c;--warn-bg:#3a2f12;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12161c;--panel:#1a2029;--ink:#e6eaf0;--muted:#98a3b3;--rule:#2f3844;
+--accent:#8fb2ea;--accent-ink:#10192a;--soft:#243249;--src-bg:#232620;--src-ink:#e4e3da;--ok:#6cc79a;--warn:#f0c15c;--warn-bg:#3a2f12;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;margin:0;
+padding-block:0 4rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:46rem;margin:0 auto}
+header.top{padding:1.5rem 0 1rem;border-bottom:2px solid var(--ink)}
+header.top .kicker{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0}
+header.top h1{font-family:var(--serif);font-size:1.7rem;line-height:1.2;margin:.2rem 0 .4rem;text-wrap:balance}
+header.top p{margin:.2rem 0;color:var(--muted);font-size:.95rem}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);
+display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;padding:.5rem 0;font-size:.88rem}
+.bar .grow{flex:1;min-width:0}
+.bar b{font-variant-numeric:tabular-nums}
+.saved{color:var(--ok)}
+.timer-warn{background:var(--warn-bg);color:var(--warn);padding:.15rem .5rem;border-radius:4px}
+section.part{margin-top:2rem}
+section.part>h2{font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid var(--rule);padding-bottom:.35rem}
+.setnote{font-size:.85rem;color:var(--muted);margin:1.6rem 0 .4rem;font-weight:600}
+.stim{background:var(--src-bg);color:var(--src-ink);font-family:var(--serif);font-size:1.02rem;line-height:1.6;border:1px solid var(--rule);
+border-radius:4px;padding:.9rem 1.1rem;margin:0 0 .8rem}
+.stim p{margin:.5rem 0}.stim .src{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin-top:.7rem;border-top:1px solid var(--rule);padding-top:.5rem}
+.stim .src-head{font-family:var(--sans);font-weight:700;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin:.8rem 0 .2rem}
+.attr{display:block;font-family:var(--sans);font-size:.82rem;color:var(--muted);margin-top:.3rem}
+.q{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:.9rem 1rem;margin:.7rem 0}
+.q .stem{margin:0 0 .6rem;font-weight:600}
+.q .num{display:inline-block;min-width:2rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.q .tag{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-left:.4rem}
+.opt{display:flex;gap:.6rem;align-items:flex-start;padding:.5rem .6rem;border:1px solid transparent;border-radius:5px;cursor:pointer;margin:.15rem 0}
+.opt:hover{background:var(--soft)}
+.opt input{margin-top:.3rem;accent-color:var(--accent)}
+.opt .l{font-weight:700;min-width:1.1rem}
+.opt:has(input:checked){background:var(--soft);border-color:var(--accent)}
+.opt:focus-within{outline:2px solid var(--accent);outline-offset:1px}
+.clear{font-size:.78rem;background:none;border:none;color:var(--muted);text-decoration:underline;cursor:pointer;padding:.2rem 0;margin-top:.3rem}
+.saq{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:1rem;margin:1rem 0}
+.saq h3{margin:.1rem 0 .6rem;font-size:1.05rem}
+.saq label{display:block;font-weight:600;margin:.9rem 0 .3rem}
+textarea{width:100%;box-sizing:border-box;min-height:5.5rem;font:inherit;line-height:1.45;color:var(--ink);background:var(--bg);
+border:1px solid var(--rule);border-radius:5px;padding:.6rem;resize:vertical}
+textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.hint{font-size:.82rem;color:var(--muted);font-weight:400}
+.tbl-wrap{overflow-x:auto;margin:.4rem 0 .8rem}
+table{border-collapse:collapse;min-width:20rem;width:100%;font-size:.93rem}
+caption{text-align:left;font-weight:600;padding-bottom:.4rem}
+th,td{border:1px solid var(--rule);padding:.4rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.actions{margin-top:2rem;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:1rem}
+button.primary{background:var(--accent);color:var(--accent-ink);border:none;border-radius:5px;padding:.7rem 1.2rem;font:inherit;font-weight:600;cursor:pointer}
+button.primary:focus-visible,button.ghost:focus-visible,.clear:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.ghost{background:none;border:1px solid var(--rule);color:var(--ink);border-radius:5px;padding:.6rem 1rem;font:inherit;cursor:pointer;margin-left:.4rem}
+#out{display:none;margin-top:.8rem}
+#status{margin:.6rem 0 0;font-size:.9rem}
+@media (max-width:480px){header.top h1{font-size:1.4rem}.opt{padding:.5rem .3rem}button.ghost{margin:.4rem 0 0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.prompt{background:var(--soft);border-left:4px solid var(--accent);padding:.8rem 1rem;margin:.8rem 0;font-weight:600;font-size:1.05rem}
+.doc-h{font-family:var(--sans);font-weight:700;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;margin:0 0 .3rem}
+details.rub{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:.6rem 1rem;margin:.8rem 0}
+details.rub summary{cursor:pointer;font-weight:600}
+details.rub ul{margin:.5rem 0 .2rem;padding-left:1.1rem}
+details.rub li{margin:.25rem 0;font-size:.93rem}
+textarea.essay{min-height:24rem}
+.wc{font-size:.85rem;color:var(--muted);margin:.3rem 0 0;font-variant-numeric:tabular-nums}
+
+    .timerbar{position:sticky;top:0;z-index:50;background:#1b2430;color:#fff;padding:10px 16px;border-radius:10px;margin:0 0 18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+    .timerbar .tval{font-variant-numeric:tabular-nums;font-weight:800;font-size:1.05rem;color:#93c5fd}
+    .timerbar button{background:#334155;color:#fff;border:1px solid #475569;border-radius:6px;padding:5px 10px;cursor:pointer;font-size:.82rem}
+    .timerbar button.active{background:#2563eb;border-color:#60a5fa}
+    .timerbar.warn{background:#92400e}
+    .timerbar.over{background:#991b1b}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+    .actions button,.actions a{background:#1d4ed8;color:#fff;border:none;border-radius:8px;padding:10px 16px;font-weight:700;cursor:pointer;text-decoration:none;font-size:.95rem}
+    .actions button.sec,.actions a.sec{background:#0f766e}
+    #copymsg{font-size:.9rem;color:#157347;font-weight:600;margin-left:6px}
+    .doc{border:1px solid #e2e0d8;background:#fcfcfa;border-radius:8px;padding:14px 16px;margin:12px 0}
+    .doc h4{margin:0 0 8px;color:#1e3a8a}
+    .ans{width:100%;font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px;border:1px solid #cbd5e1;border-radius:6px;margin-top:6px;box-sizing:border-box}
+    .copybox{width:100%;font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;padding:10px;border:1px solid #cbd5e1;border-radius:6px;background:#f8fafc;margin-top:10px;box-sizing:border-box}
+    .saq-tip{background:#eff6ff;border-left:4px solid #1d4ed8;padding:10px 14px;border-radius:6px;margin:10px 0 14px;font-size:.93rem}
+    </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="timerbar" id="timerbar">
+    <div><span id="tlabel">MCQ</span> · <span class="tval" id="tval">6:00 left</span> &nbsp;|&nbsp; <span id="mcqcount">0/5 MCQ answered</span></div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+      <button type="button" class="secbtn active" data-sec="mcq">MCQ (6m)</button>
+      <button type="button" class="secbtn" data-sec="saq">SAQ (12m)</button>
+      <button type="button" class="secbtn" data-sec="dbq">DBQ (24m)</button>
+      <button type="button" id="tpause">Pause</button>
+    </div>
+    <div style="width:100%;font-size:.78rem;color:#cbd5e1" id="tused">MCQ 0/6m · SAQ 0/12m · DBQ 0/24m</div>
+  </div>
+
+  <header>
+    <p class="kicker">AP World History: Modern · Unit 7: Global Conflict (c. 1900 – present) · Targeted Fix Drill</p>
+    <h1>AP World Unit 7 Targeted Drill (5 MCQ · 1 Table SAQ · 1 DBQ HIPP/Complexity)</h1>
+    <p class="sub">Total: <b>10 raw points</b> (5 MCQ + 3 Table-SAQ + 2 DBQ [Sourcing/HIPP + Complexity]) · Suggested pacing: <b>42 min</b> (6m MCQ · 12m SAQ · 24m DBQ) · Version <code>v1-2026-12-29</code></p>
+  </header>
+
+  <section class="sec" id="sec-mcq">
+    <h2>Part A · Multiple-Choice Questions (5 pts · 6 min)</h2>
+    <p class="note">Every item uses a stimulus and requires Unit 7 historical reasoning. No answer key is embedded in this page.</p>
+    <p class="setnote">Questions 1-3 refer to the passage below.</p><div class="stim" role="region" aria-label="Source: Postwar Imperial Order and Economic Crisis (1919–1938)"><p>When diplomats adjourned from Paris in 1919, spokesmen for the victorious empires insisted that the new League of Nations system represented a decisive break from nineteenth-century conquest. Former Ottoman provinces in the Middle East and German colonies in Africa were reclassified as mandates to be guided toward eventual self-government, while President Wilson's rhetoric of self-determination circulated widely across Cairo, Delhi, and Shanghai. Yet European treasuries remained drained by four years of trench warfare, and imperial ministries depended heavily on colonial raw materials, customs revenue, and strategic sea lanes to repay wartime debts. A decade later, the collapse of global trade after 1929 sharply reduced export prices for cotton, rubber, cocoa, and tin across Asia and Africa, even as colonial administrations kept direct land and poll taxes largely fixed in cash. Across these territories, veterans, urban lawyers, labor organizers, and rural smallholders increasingly questioned the legitimacy of foreign oversight. Meanwhile, European empires themselves diverged sharply from the liberal free-trade rhetoric of the pre-1914 era, erecting protective tariff blocs, devaluing currencies, and subordinating colonial commerce to metropolitan recovery.</p><div class="src">Adapted from a world-history synthesis of interwar imperialism and the global economy, composed for this assessment (1919–1938)</div></div><div class="q" id="q1"><p class="stem"><span class="num">1.</span>In practice, which development most directly undermined the claim that League of Nations mandates represented a decisive break from pre-1914 European imperialism?</p><label class="opt"><input type="radio" name="q1" value="A"><span class="l">A</span><span>The United States joined the League Council and took direct administrative control over German colonies in East Africa.</span></label><label class="opt"><input type="radio" name="q1" value="B"><span class="l">B</span><span>Japan surrendered Germany&#x27;s former concessions in China&#x27;s Shandong Peninsula right after the Paris Peace Conference.</span></label><label class="opt"><input type="radio" name="q1" value="C"><span class="l">C</span><span>Independent governments in Egypt and Iraq entered the League of Nations in 1919 with full control of tariffs and armies.</span></label><label class="opt"><input type="radio" name="q1" value="D"><span class="l">D</span><span>Britain and France held former Ottoman Arab lands as Class A mandates tied to wartime pacts like Sykes-Picot.</span></label><button type="button" class="clear" data-q="1">Clear answer</button></div><div class="q" id="q2"><p class="stem"><span class="num">2.</span>All of the following developments are factually accurate regarding global developments during the 1930s. Which policy most closely paralleled European empires&#x27; shift toward protective tariff blocs described in the passage?</p><label class="opt"><input type="radio" name="q2" value="A"><span class="l">A</span><span>Nationalist China faced regional warlords, Communist rebels, and Japanese expansion in Manchuria after 1931.</span></label><label class="opt"><input type="radio" name="q2" value="B"><span class="l">B</span><span>Mexico under Lázaro Cárdenas nationalized foreign oil firms in 1938 and founded the state company Pemex.</span></label><label class="opt"><input type="radio" name="q2" value="C"><span class="l">C</span><span>The Soviet Union launched a second Five-Year Plan targeting heavy industry and collectivized grain quotas.</span></label><label class="opt"><input type="radio" name="q2" value="D"><span class="l">D</span><span>The United States passed the Smoot-Hawley Tariff (1930) while expanding domestic New Deal regulation.</span></label><button type="button" class="clear" data-q="2">Clear answer</button></div><div class="q" id="q3"><p class="stem"><span class="num">3.</span>The passage&#x27;s description of falling commodity prices alongside fixed cash taxes during the 1930s best explains which historical outcome in the colonial world?</p><label class="opt"><input type="radio" name="q3" value="A"><span class="l">A</span><span>Rapid expansion of heavy metallurgical factories across French West Africa designed to rival Ruhr Valley steel production.</span></label><label class="opt"><input type="radio" name="q3" value="B"><span class="l">B</span><span>Mass participation in anticolonial protests and boycotts, such as the Salt March in India and cocoa hold-ups in British West Africa.</span></label><label class="opt"><input type="radio" name="q3" value="C"><span class="l">C</span><span>Voluntary dismantling of the British Indian Army in response to Great Depression budget shortfalls across the Empire.</span></label><label class="opt"><input type="radio" name="q3" value="D"><span class="l">D</span><span>Complete abolition of indentured and forced labor recruitment across European empires immediately after the 1929 stock market crash.</span></label><button type="button" class="clear" data-q="3">Clear answer</button></div><p class="setnote">Questions 4-5 refer to the table below.</p><div class="stim" role="region" aria-label="Source: Industrial Output, Unemployment, and Wartime Indicators (1928–1944)"><div class="tbl-wrap"><table><caption>Comparative Economic &amp; Industrial Indicators, Selected Powers (1928–1944)</caption><thead><tr><th>State / Territory</th><th>Industrial Output Index (1928 = 100) · 1932</th><th>Industrial Output Index (1928 = 100) · 1937</th><th>Peak 1930s Unemployment Est.</th><th>1939–1944 Wartime Economic Shift</th></tr></thead><tbody><tr><td>United States</td><td>58</td><td>103</td><td>~25% (1933)</td><td>Private factories retooled via federal contracts; massive naval/air output</td></tr><tr><td>Soviet Union</td><td>195 (official est.)</td><td>400+ (official est.)</td><td>Near 0% (official)</td><td>Relocated plants east of Urals; severe civilian rationing &amp; labor discipline</td></tr><tr><td>Germany</td><td>59</td><td>117</td><td>~30% (1932)</td><td>State-directed rearmament, synthetic fuels, and forced labor from occupied Europe</td></tr><tr><td>Japan</td><td>98</td><td>169</td><td>~6%–8% (rural underemployment high)</td><td>Zaibatsu &amp; military planning; acute oil/steel shortages after 1941</td></tr><tr><td>British India</td><td>105</td><td>134</td><td>Not centrally recorded</td><td>Textiles/steel output expanded; heavy rail diversions &amp; 1943 Bengal rice-price spike</td></tr></tbody></table></div><div class="src">Compiled from historical economic estimates and wartime production surveys, 1928–1944 (for assessment use)</div></div><div class="q" id="q4"><p class="stem"><span class="num">4.</span>Which factor most directly accounts for the sharp divergence between the Soviet Union&#x27;s industrial output index and those of the United States and Germany between 1928 and 1932?</p><label class="opt"><input type="radio" name="q4" value="A"><span class="l">A</span><span>Soviet farming prospered as peasants voluntarily merged small plots into cooperative estates without resistance.</span></label><label class="opt"><input type="radio" name="q4" value="B"><span class="l">B</span><span>Staying on the gold standard preserved Western bank deposits in Moscow throughout the 1929 banking panic.</span></label><label class="opt"><input type="radio" name="q4" value="C"><span class="l">C</span><span>Stalin&#x27;s First Five-Year Plan drove state-directed output while insulating the USSR from global credit markets.</span></label><label class="opt"><input type="radio" name="q4" value="D"><span class="l">D</span><span>German reparations under the Dawes Plan directly financed Soviet consumer-goods factories in the early 1930s.</span></label><button type="button" class="clear" data-q="4">Clear answer</button></div><div class="q" id="q5"><p class="stem"><span class="num">5.</span>Taken together with historical developments during World War II, the 1939–1944 row for British India best illustrates which broader consequence of total war for European empires?</p><label class="opt"><input type="radio" name="q5" value="A"><span class="l">A</span><span>Wartime mobilization expanded local industry while worsening civilian scarcity and fueling demands for independence.</span></label><label class="opt"><input type="radio" name="q5" value="B"><span class="l">B</span><span>Wartime demand for Indian grain led Britain to grant India full dominion independence before late 1941.</span></label><label class="opt"><input type="radio" name="q5" value="C"><span class="l">C</span><span>British officials ended export taxes and suspended railway operations across India throughout World War II.</span></label><label class="opt"><input type="radio" name="q5" value="D"><span class="l">D</span><span>Japanese forces captured Delhi in 1943, halting Indian textile and steel output for the Allied war effort.</span></label><button type="button" class="clear" data-q="5">Clear answer</button></div>
+  </section>
+
+  <section class="sec" id="sec-saq">
+    <h2>Part B · Short-Answer Question — “Using the table” ONLY (3 pts · 12 min)</h2>
+    <div class="saq-tip"><b>Targeted Rule:</b> All 3 parts explicitly say <i>“Using the table...”</i> Start <b>every</b> answer by citing at least <b>two specific cells/numbers</b> from the table, then explain the historical link.</div>
+    <div class="saq"><h3>SAQ · Data Table ONLY: World War II Mobilization, Losses, and Outcomes (1938–1945)</h3><div class="stim" role="region" aria-label="Source: SAQ · Data Table ONLY: World War II Mobilization, Losses, and Outcomes (1938–1945)"><div class="tbl-wrap"><table><caption>Selected Combatant Economies and Mobilization Indicators, 1938–1945</caption><thead><tr><th>Combatant State</th><th>Peak Share of GDP Spent on War</th><th>Approx. Total War Dead (Mil. + Civ.)</th><th>Primary Labor / Production Strategy</th><th>Notable Domestic Impact</th></tr></thead><tbody><tr><td>United States</td><td>~42% (1944)</td><td>~418,000</td><td>Private industry retooled via federal contracts; women &amp; Great Migration labor</td><td>Industrial boom ended Great Depression; mainland cities undamaged</td></tr><tr><td>Soviet Union</td><td>~61% (1942–1943)</td><td>~24–27 million</td><td>Central state directives; factories evacuated east of Urals</td><td>Catastrophic demographic loss &amp; ruined western agriculture/infrastructure</td></tr><tr><td>Germany</td><td>~70% (1943–1944)</td><td>~6.6–8.8 million</td><td>Total-war state controls; coerced &amp; enslaved labor from occupied Europe</td><td>Severe Allied strategic bombing &amp; collapse of urban transport by 1945</td></tr><tr><td>Japan</td><td>~76% (1944)</td><td>~2.6–3.1 million</td><td>State-zaibatsu integration; wartime rationing &amp; mobilized students/women</td><td>Acute oil/steel blockade, firebombing, &amp; atomic attacks (Aug. 1945)</td></tr></tbody></table></div><div class="src">Compiled from historical wartime GDP accounts and demographic estimates, 1938–1945 (for assessment use)</div></div><label for="SAQ1a">(a) Using the table, explain ONE contrast between how the United States and the Soviet Union mobilized their economies during World War II.</label><textarea class="ans" id="SAQ1a" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea><label for="SAQ1b">(b) Using the table, explain ONE factor that contributed to the eventual defeat of Germany OR Japan by 1945.</label><textarea class="ans" id="SAQ1b" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea><label for="SAQ1c">(c) Using the table, explain ONE post-1945 geopolitical or economic consequence resulting from the war&#x27;s uneven human and infrastructural costs.</label><textarea class="ans" id="SAQ1c" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea></div>
+  </section>
+
+  <section class="sec" id="sec-dbq">
+    <h2>Part C · Unit 7 DBQ — Sourcing (HIPP) &amp; Complexity ONLY (2 pts · 24 min)</h2>
+    
+    <div class="dbq-box">
+      <h3>Unit 7 DBQ Practice — Sourcing (HIPP) &amp; Complexity ONLY (c. 1929–1945)</h3>
+      <div class="prompt"><b>DBQ Prompt:</b> Evaluate the extent to which the Great Depression and total war mobilization transformed the relationship between governments and ordinary citizens between c. 1929 and c. 1945.</div>
+      <div class="notice" style="background:#fffbeb;border-left:4px solid #d97706;padding:12px 15px;border-radius:6px;margin:12px 0;font-size:.95rem">
+        <b>Targeted Drill — Do NOT write a full essay!</b> Complete <b>ONLY</b> the two boxes below (plus the optional 1-sentence thesis frame if it helps anchor your Complexity paragraph):
+        <ul style="margin:6px 0 0;padding-left:18px">
+          <li><b>Task 1 · Sourcing / HIPP (1 pt):</b> Choose <b>at least 3–4 documents</b> (AP rule requires 2+ valid explanations). For each, write: <code>[Exact Author / Date / Situation] + [Why they care / Audience] + [How it shapes your argument]</code>. Do <b>not</b> say “someone from [country]” or merely repeat facts already inside the document!</li>
+          <li><b>Task 2 · Complexity (1 pt):</b> Write <b>ONE</b> analytical synthesis paragraph (<b>5–7 sentences</b>) comparing at least two different systems/regions/documents (e.g., democratic welfare vs. totalitarian coercion vs. colonial extraction) <b>OR</b> weighing expansion of rights against state coercion/human cost — and connect back to an “extent” judgment.</li>
+        </ul>
+      </div>
+      <div class="doc"><h4>Document 1</h4><p>Millions of willing citizens stand idle today through no fault of their own. If our federal government refuses to step into the breach with public works, guaranteed bank deposits, and modest old-age pensions, then hunger will corrode faith in democratic institutions themselves. These programs do not replace private enterprise; they preserve it. Yet even as we build dams and highways across the states, Congress must recognize that relief rolls in the rural South still exclude countless sharecroppers and domestic workers whose wages remain beyond the law's protection.</p><div class="src">Adapted from an assessment-written radio address modeled on a federal relief administrator&#x27;s speech, Washington, D.C., 1935</div></div><div class="doc"><h4>Document 2</h4><p>Last autumn the brigade officers entered our village with armed militia and took not only the state grain quota, but the seed corn stored for spring planting. When our families hid small sacks beneath the floorboards, inspectors probed the dirt floors with iron rods and denounced anyone protesting as a 'kulak saboteur.' We are told the grain must feed the new steel cities in the east, yet our children swell from hunger while empty carts sit beside the railway siding.</p><div class="src">Adapted from an assessment-written composite petition modeled on rural peasant accounts in central Ukraine, 1932</div></div><div class="doc"><h4>Document 3</h4><p>The paralysis of the Weimar years has ended because the state and the factory owner now march under one banner. New highway projects and armament orders have emptied the unemployment offices in our district, restoring discipline to the shop floor. Old trade-union strikes that once disrupted deliveries have been replaced by the Labor Front, ensuring that wages remain steady and output targets are met without delay. Critics abroad complain of lost liberties, yet a worker who brings home bread owes that stability to firm national command.</p><div class="src">Adapted from an assessment-written editorial modeled on a German industrial trade newspaper, Berlin, 1936</div></div><div class="doc"><h4>Document 4</h4><p>Foreign oil companies operating on our soil have amassed immense profits while paying our drillers meager wages and refusing to obey rulings of our Supreme Court. No sovereign republic can tolerate corporations that act as a second government above the law. By bringing these oil fields under national ownership, the state pledges that mineral wealth drawn from Mexican earth will fund rural schools, public roads, and the dignity of working families—even if foreign buyers respond with temporary boycotts.</p><div class="src">Adapted from an assessment-written public statement modeled on a Ministry of Finance address, Mexico City, 1938</div></div><div class="doc"><h4>Document 5</h4><p>Central Government Expenditure as an Approximate Share of GDP, Selected States (1928–1943):</p><div class="tbl-wrap"><table><caption>Estimated Central Government Spending (% of GDP) &amp; Key State Controls, 1928 vs. 1936 vs. 1943</caption><thead><tr><th>State</th><th>1928</th><th>1936</th><th>1943 (Total War)</th><th>Primary State-Citizen Mechanism</th></tr></thead><tbody><tr><td>United States</td><td>~3%</td><td>~10%</td><td>~43%</td><td>Social Security, WPA, wartime rationing &amp; federal war contracts</td></tr><tr><td>United Kingdom</td><td>~18%</td><td>~20%</td><td>~55%</td><td>Unemployment relief, Beveridge proposals, civilian conscription &amp; rationing</td></tr><tr><td>Germany</td><td>~17%</td><td>~34%</td><td>~68%</td><td>Rearmament state, Labor Front, Gestapo surveillance &amp; forced labor</td></tr><tr><td>Soviet Union</td><td>~25%</td><td>~45%</td><td>~61%+</td><td>Five-Year Plans, collectivization, NKVD policing &amp; total war relocation</td></tr><tr><td>Brazil</td><td>~10%</td><td>~13%</td><td>~15%</td><td>Estado Novo (from 1937) tariffs, state steel projects &amp; regulated labor unions</td></tr></tbody></table></div><div class="src">Compiled from historical macroeconomic estimates and fiscal surveys, 1928–1943 (for assessment use)</div></div><div class="doc"><h4>Document 6</h4><p>Rice prices in our district have climbed nearly fourfold since military authorities requisitioned riverboats and redirected rolling stock to move troops toward the eastern front. Village shops stand bare, and destitute families arrive at Calcutta stations every night seeking gruel from emergency kitchens. When we telegraph headquarters requesting emergency imports from neighboring provinces, officials cite shipping shortages and priority rations for industrial munitions workers keeping the empire's supply lines running.</p><div class="src">Adapted from an assessment-written dispatch modeled on a provincial relief inspector&#x27;s report, Calcutta, 1943</div></div><div class="doc"><h4>Document 7</h4><p>Two years ago I kept books for a neighborhood grocer; tonight I rivet wing panels on the swing shift at forty dollars a week—more than my family saw in most Depression weeks. Our plant supervisor reminds us on every loudspeaker that a steady hand protects our brothers overseas, and for the first time my paycheck pays my own rent and buys war bonds. Still, the male inspectors doing the same work draw a higher rate, and the foreman hints our jobs will vanish the morning the boys sail home. We are proud to build these bombers, yet many of us will not quietly step back behind the kitchen door.</p><div class="src">Adapted from an assessment-written letter modeled on a female aircraft-plant machinist&#x27;s correspondence to a local newspaper, Detroit, 1943</div></div>
+      <div class="writebox" style="margin-top:20px">
+        <label for="DBQ_THESIS"><b>Optional (Ungraded):</b> Working 1-sentence Thesis Frame (helps anchor your Complexity paragraph)</label>
+        <textarea class="ans" id="DBQ_THESIS" rows="2" placeholder="Optional: Although..., the Great Depression and total war overwhelmingly transformed..."></textarea>
+
+        <label for="DBQ_HIPP" style="margin-top:14px;display:block"><b>Task 1 · Sourcing / HIPP (1 pt — pick 3–4 docs; label each clearly, e.g., Doc 1:, Doc 2:, Doc 6:, Doc 7:)</b></label>
+        <textarea class="ans" id="DBQ_HIPP" rows="9" placeholder="Doc 1 (Purpose/POV): Because the author is...
+
+Doc 2 (Historical Situation): Writing in 1932 during...
+
+Doc 6 (Audience/Situation): ...
+
+Doc 7 (POV/Audience): ..."></textarea>
+
+        <label for="DBQ_COMPLEXITY" style="margin-top:14px;display:block"><b>Task 2 · Complexity Synthesis Paragraph (1 pt — 5–7 sentences comparing systems/documents &amp; qualifying the extent)</b></label>
+        <textarea class="ans" id="DBQ_COMPLEXITY" rows="8" placeholder="Write one analytical synthesis paragraph contrasting at least two groups of documents of your choice and explaining WHY their state-citizen relationships diverged..."></textarea>
+      </div>
+    </div>
+    
+  </section>
+
+  <section class="sec" id="sec-submit">
+    <h2>Finish &amp; Submit</h2>
+    <p>Progress auto-saves in your browser. Click <b>Copy answers</b> below, then paste the formatted block into chat for grading and feedback.</p>
+    <div class="actions">
+      <button type="button" id="copybtn">Copy answers</button>
+      <a class="sec" id="mailbtn" href="#">Email answers</a>
+      <span id="copymsg"></span>
+    </div>
+    <textarea id="outbox" class="copybox" rows="12" readonly style="display:none"></textarea>
+  </section>
+</div>
+<script>
+    const TEST_ID = "ap_world_unit7_drill10";
+    const VERSION = "v1-2026-12-29";
+    const STORE = "ap_world_unit7_drill10_v1";
+    const TIMERS = {"mcq": 6, "saq": 12, "dbq": 24};
+    const MCQ_N = 5;
+    let activeSec = 'mcq';
+    let elapsed = {mcq:0, saq:0, dbq:0};
+    let running = true;
+
+    function loadState(){
+      try {
+        const s = JSON.parse(localStorage.getItem(STORE) || '{}');
+        if (s.mcq) Object.entries(s.mcq).forEach(([k,v])=>{ const el = document.querySelector(`input[name="q${k}"][value="${v}"]`); if (el) el.checked = true; });
+        if (s.txt) Object.entries(s.txt).forEach(([k,v])=>{ const el = document.getElementById(k); if (el) el.value = v; });
+        if (s.elapsed) elapsed = Object.assign(elapsed, s.elapsed);
+      } catch(e){}
+    }
+    function saveState(){
+      const mcq = {};
+      for (let i=1;i<=MCQ_N;i++){ const el = document.querySelector(`input[name="q${i}"]:checked`); if (el) mcq[i]=el.value; }
+      const txt = {};
+      ['SAQ1a','SAQ1b','SAQ1c','DBQ_THESIS','DBQ_HIPP','DBQ_COMPLEXITY'].forEach(id=>{ const el=document.getElementById(id); if(el) txt[id]=el.value; });
+      try { localStorage.setItem(STORE, JSON.stringify({mcq, txt, elapsed})); } catch(e){}
+      updateCount();
+    }
+    function updateCount(){
+      let done = 0;
+      for (let i=1;i<=MCQ_N;i++) if (document.querySelector(`input[name="q${i}"]:checked`)) done++;
+      const el = document.getElementById('mcqcount');
+      if (el) el.textContent = `${done}/${MCQ_N} MCQ answered`;
+    }
+    function fmt(sec){
+      const s = Math.max(0, Math.floor(sec));
+      return `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+    }
+    function renderTimer(){
+      const lim = TIMERS[activeSec]*60;
+      const rem = lim - elapsed[activeSec];
+      const bar = document.getElementById('timerbar');
+      document.getElementById('tlabel').textContent = activeSec.toUpperCase();
+      document.getElementById('tval').textContent = (rem >= 0 ? fmt(rem) + ' left' : '+' + fmt(-rem) + ' over');
+      document.getElementById('tused').textContent = `MCQ ${Math.round(elapsed.mcq/60)}/${TIMERS.mcq}m · SAQ ${Math.round(elapsed.saq/60)}/${TIMERS.saq}m · DBQ ${Math.round(elapsed.dbq/60)}/${TIMERS.dbq}m`;
+      bar.classList.toggle('warn', rem <= 120 && rem >= 0);
+      bar.classList.toggle('over', rem < 0);
+      document.querySelectorAll('.secbtn').forEach(b=>b.classList.toggle('active', b.dataset.sec===activeSec));
+    }
+    setInterval(()=>{ if(running){ elapsed[activeSec]++; renderTimer(); if(elapsed[activeSec]%5===0) saveState(); } }, 1000);
+    document.querySelectorAll('.secbtn').forEach(b=>b.addEventListener('click', ()=>{ activeSec=b.dataset.sec; renderTimer(); }));
+    document.getElementById('tpause').addEventListener('click', (e)=>{ running=!running; e.target.textContent=running?'Pause':'Resume'; });
+    document.querySelectorAll('input[type="radio"], textarea.ans').forEach(el=>el.addEventListener('change', saveState));
+    document.querySelectorAll('textarea.ans').forEach(el=>el.addEventListener('input', saveState));
+    document.querySelectorAll('.clear').forEach(b=>b.addEventListener('click', ()=>{
+      const q=b.dataset.q; document.querySelectorAll(`input[name="q${q}"]`).forEach(r=>r.checked=false); saveState();
+    }));
+
+    function buildOutput(){
+      const picks = [];
+      for (let i=1;i<=MCQ_N;i++){ const el=document.querySelector(`input[name="q${i}"]:checked`); picks.push(`${i}-${el?el.value:'blank'}`); }
+      const g = id => (document.getElementById(id)?.value || '').trim();
+      return [
+        `TEST: ${TEST_ID} | VERSION: ${VERSION}`,
+        '',
+        `MCQ: ${picks.join(', ')}`,
+        '',
+        `SAQ1a: ${g('SAQ1a')}`,
+        '',
+        `SAQ1b: ${g('SAQ1b')}`,
+        '',
+        `SAQ1c: ${g('SAQ1c')}`,
+        '',
+        `DBQ_THESIS_OPTIONAL: ${g('DBQ_THESIS')}`,
+        '',
+        `DBQ_HIPP: ${g('DBQ_HIPP')}`,
+        '',
+        `DBQ_COMPLEXITY: ${g('DBQ_COMPLEXITY')}`,
+        '',
+        `SECTION_TIME: MCQ=${Math.round(elapsed.mcq/60)}/${TIMERS.mcq}m, SAQ=${Math.round(elapsed.saq/60)}/${TIMERS.saq}m, DBQ=${Math.round(elapsed.dbq/60)}/${TIMERS.dbq}m`
+      ].join('\n');
+    }
+    function copyAnswers(){
+      const txt = buildOutput();
+      const box = document.getElementById('outbox');
+      box.value = txt;
+      box.style.display = 'block';
+      const msg = document.getElementById('copymsg');
+      const ok = () => { msg.textContent = 'Copied! Paste it into chat to grade.'; };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(ok).catch(()=>{ box.select(); try{ document.execCommand('copy'); ok(); }catch(e){ msg.textContent='Selected below — press Cmd+C to copy.'; } });
+      } else {
+        box.select();
+        try { document.execCommand('copy'); ok(); } catch(e){ msg.textContent='Selected below — press Cmd+C to copy.'; }
+      }
+      const mail = document.getElementById('mailbtn');
+      mail.href = 'mailto:?subject=' + encodeURIComponent(TEST_ID + ' answers') + '&body=' + encodeURIComponent(txt);
+    }
+    document.getElementById('copybtn').addEventListener('click', copyAnswers);
+    document.getElementById('mailbtn').addEventListener('click', copyAnswers);
+    loadState(); updateCount(); renderTimer();
+    </script>
+</body>
+</html>

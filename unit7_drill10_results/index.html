@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit 7 Targeted Drill — Scorecard &amp; Feedback (8/10)</title>
+<style>
+  :root{
+    --bg:#f8f7f4;--card:#ffffff;--ink:#1b2430;--muted:#5b6472;--line:#e2e0d8;
+    --good:#157347;--goodbg:#e9f7ef;--bad:#b42318;--badbg:#fef2f2;
+    --warn:#b45309;--warnbg:#fffbeb;--accent:#1d4ed8;--soft:#eff6ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:24px 16px 64px}
+  .wrap{max-width:980px;margin:0 auto}
+  header{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 28px;margin-bottom:20px}
+  .kicker{text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;color:var(--accent);font-weight:700;margin:0 0 6px}
+  h1{margin:0 0 8px;font-size:1.75rem;line-height:1.25}
+  h2{margin:0 0 14px;font-size:1.28rem;border-bottom:2px solid var(--line);padding-bottom:8px}
+  h3{margin:18px 0 8px;font-size:1.06rem}
+  .sub{margin:0;color:var(--muted)}
+  .score-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;margin-top:16px}
+  .stat{background:var(--soft);border:1px solid #dbeafe;border-radius:10px;padding:12px 14px}
+  .stat .big{font-size:1.55rem;font-weight:800;color:var(--accent);line-height:1.1}
+  .stat .lbl{font-size:.82rem;color:var(--muted);margin-top:4px}
+  .stat.good{background:var(--goodbg);border-color:#a7e3c1}
+  .stat.good .big{color:var(--good)}
+  .stat.warn{background:var(--warnbg);border-color:#fde68a}
+  .stat.warn .big{color:var(--warn)}
+  .stat.bad{background:var(--badbg);border-color:#f5c2c7}
+  .stat.bad .big{color:var(--bad)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 26px;margin-bottom:20px}
+  .badge{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 9px;border-radius:999px;vertical-align:middle;white-space:nowrap}
+  .badge.good{background:var(--good);color:#fff}
+  .badge.bad{background:var(--bad);color:#fff}
+  .badge.warn{background:var(--warn);color:#fff}
+  .badge.info{background:var(--accent);color:#fff}
+  .callout{background:var(--warnbg);border-left:4px solid #d97706;padding:14px 16px;border-radius:6px;margin:14px 0}
+  .callout.blue{background:var(--soft);border-left-color:var(--accent)}
+  .callout.good{background:var(--goodbg);border-left-color:var(--good)}
+  .callout.bad{background:var(--badbg);border-left-color:var(--bad)}
+  .miss-box{border:1px solid #f5c2c7;background:var(--badbg);border-radius:10px;padding:16px 18px;margin:14px 0}
+  .miss-box h3{margin-top:0;color:var(--bad)}
+  .quote{background:#fcfcfa;border-left:3px solid #94a3b8;padding:10px 14px;margin:10px 0;font-size:.94rem;color:#334155;border-radius:0 6px 6px 0}
+  .model{background:var(--goodbg);border-left:3px solid var(--good);padding:10px 14px;margin:10px 0;font-size:.94rem;color:#14532d;border-radius:0 6px 6px 0}
+  .checklist{padding-left:20px;margin:8px 0}
+  .checklist li{margin:7px 0}
+  table{width:100%;border-collapse:collapse;font-size:.91rem;margin-top:10px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f3f2ee;font-weight:700}
+  tr.row-miss td{background:var(--badbg)}
+  tr.row-warn td{background:var(--warnbg)}
+  tr.row-ok td{background:#fff}
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:10px}
+  .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .toc a{font-size:.86rem;font-weight:600;color:var(--accent);text-decoration:none;background:var(--soft);border:1px solid #dbeafe;padding:5px 11px;border-radius:999px}
+  .toc a:hover{background:#dbeafe}
+  .note{font-size:.86rem;color:var(--muted)}
+  code{background:#f1f5f9;padding:1px 5px;border-radius:4px;font-size:.88em}
+  @media print{
+    body{background:#fff;padding:0}
+    .card,header{border-color:#ccc;break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">AP World History: Modern · Unit 7 Targeted Drill Feedback</p>
+  <h1>Scorecard &amp; Targeted Feedback — 8 / 10 (80.0%)</h1>
+  <p class="sub">Test: <code>ap_world_unit7_drill10</code> (v1-2026-12-29) · Topics 7.4–7.8 (Global Conflict, c. 1919–1945) · Graded 2026-12-30 on Official Spring 2024 AP Rubrics</p>
+
+  <div class="score-grid">
+    <div class="stat good">
+      <div class="big">8 / 10</div>
+      <div class="lbl">Total Raw Score (80.0%)</div>
+    </div>
+    <div class="stat good">
+      <div class="big">5 / 5</div>
+      <div class="lbl">MCQ (100%) · 5/6 min</div>
+    </div>
+    <div class="stat bad">
+      <div class="big">1 / 3</div>
+      <div class="lbl">Table SAQ (33.3%) · 12/12 min</div>
+    </div>
+    <div class="stat good">
+      <div class="big">2 / 2</div>
+      <div class="lbl">DBQ HIPP &amp; Comp. (100%) · 24/24 min</div>
+    </div>
+  </div>
+
+  <div class="callout good">
+    <b>Major DBQ breakthrough — 2/2 on Sourcing &amp; Complexity + 5/5 MCQ sweep!</b> You directly fixed <b>both</b> DBQ skills you missed on the Unit 6 test: you earned <b>Sourcing/HIPP (1/1)</b> by successfully analyzing Doc 1's purpose and Doc 3's POV, and earned <b>Complexity (1/1)</b> by explicitly contrasting democratic U.S. intervention (Doc 1) against authoritarian Nazi coercion (Doc 3). You also went <b>5/5 on MCQ</b> (including all 3 Demanding items and the accurate-fact frame) in 5 minutes.<br>
+    <b>What still needs one quick fix:</b> Both lost points came from the <b>Table-Only SAQ (1/3)</b> — <b>SAQ 1a</b> stopped at <i>identifying</i> the U.S./USSR difference without explaining <i>how/why</i> or giving a second USSR table detail, and <b>SAQ 1c</b> wrote a vague outcome (<i>"slight disadvantage in the Cold War"</i>) instead of explaining a concrete post-1945 economic or geopolitical consequence anchored in the table's numbers.
+  </div>
+
+  <nav class="toc">
+    <a href="#scorecard">1. Scorecard Tables</a>
+    <a href="#progress">2. Breakthrough vs. Unit 6</a>
+    <a href="#saq">3. Table SAQ Review (1/3) &amp; Fixes</a>
+    <a href="#dbq">4. DBQ Targeted Review (2/2)</a>
+    <a href="#fixplan">5. Weak Spots &amp; Fix Plan</a>
+  </nav>
+</header>
+
+<!-- 1. SCORECARD -->
+<section class="card" id="scorecard">
+  <h2>1. Scorecard Breakdown</h2>
+
+  <h3>Section Summary</h3>
+  <table>
+    <thead><tr><th>Section</th><th>Score</th><th>%</th><th>Time Used</th><th>Points Lost</th></tr></thead>
+    <tbody>
+      <tr class="row-ok"><td><b>Part A · MCQ</b> (5 stimulus items)</td><td><b>5 / 5</b></td><td>100.0%</td><td>5 / 6 min</td><td>None (0 misses — 3/3 Demanding, 1/1 accurate-fact frame!)</td></tr>
+      <tr class="row-miss"><td><b>Part B · Table-Only SAQ</b> (3 parts)</td><td><b>1 / 3</b></td><td>33.3%</td><td>12 / 12 min</td><td>SAQ 1a (0/1) &amp; SAQ 1c (0/1)</td></tr>
+      <tr class="row-ok"><td><b>Part C · DBQ Targeted</b> (Sourcing + Complexity only)</td><td><b>2 / 2</b></td><td>100.0%</td><td>24 / 24 min</td><td>None (Doc 1 ✅ + Doc 3 ✅ HIPP; Complexity ✅!)</td></tr>
+      <tr><td><b>Total</b></td><td><b>8 / 10</b></td><td><b>80.0%</b></td><td><b>41 / 42 min</b></td><td><b>2 points total (both in SAQ)</b></td></tr>
+    </tbody>
+  </table>
+  <p class="note">Scores reflect raw points on this targeted practice drill and do not predict an official AP 1–5 exam score. Only the two DBQ rows assigned in this drill (Sourcing/HIPP and Complexity) were scored.</p>
+
+  <div class="grid2">
+    <div>
+      <h3>MCQ by Topic (5 / 5)</h3>
+      <table>
+        <thead><tr><th>Topic</th><th>Score</th><th>%</th></tr></thead>
+        <tbody>
+          <tr class="row-ok"><td>7.4 Economy in the Interwar Period</td><td>2 / 2</td><td>100%</td></tr>
+          <tr class="row-ok"><td>7.5 Unresolved Tensions After WWI</td><td>2 / 2</td><td>100%</td></tr>
+          <tr class="row-ok"><td>7.7 Conducting World War II</td><td>1 / 1</td><td>100%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h3>MCQ by Skill &amp; Difficulty</h3>
+      <table>
+        <thead><tr><th>Skill</th><th>Score</th><th>%</th></tr></thead>
+        <tbody>
+          <tr class="row-ok"><td>Causation</td><td>3 / 3</td><td>100%</td></tr>
+          <tr class="row-ok"><td>Comparison</td><td>2 / 2</td><td>100%</td></tr>
+        </tbody>
+      </table>
+      <table style="margin-top:12px">
+        <thead><tr><th>Difficulty / Type</th><th>Score</th><th>%</th></tr></thead>
+        <tbody>
+          <tr class="row-ok"><td>Moderate (M)</td><td>2 / 2</td><td>100%</td></tr>
+          <tr class="row-ok"><td>Demanding (D)</td><td>3 / 3</td><td>100%</td></tr>
+          <tr class="row-ok"><td>Accurate-Fact Frame</td><td>1 / 1</td><td>100%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 2. PROGRESS -->
+<section class="card" id="progress">
+  <h2>2. Breakthrough vs. Unit 6 Test</h2>
+  <table>
+    <thead><tr><th>Target Skill from Unit 6</th><th>Unit 6 Result</th><th>Unit 7 Drill Result</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr class="row-ok">
+        <td><b>MCQ Accuracy (Harder Distractors)</b></td>
+        <td>25 / 25 (100%)</td>
+        <td><b>5 / 5 (100%)</b> in 5m</td>
+        <td><span class="badge good">Locked In</span> Zero misses across 30 straight MCQs!</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>DBQ Sourcing / HIPP (2+ docs)</b></td>
+        <td>0 / 1 (1 of 3 stuck)</td>
+        <td><b>1 / 1 (2 of 3 stuck)</b></td>
+        <td><span class="badge good">Fixed!</span> Doc 1 (Purpose) &amp; Doc 3 (POV) both earned full credit.</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>DBQ Complexity Paragraph</b></td>
+        <td>0 / 1 (single-doc summary)</td>
+        <td><b>1 / 1 (earned)</b></td>
+        <td><span class="badge good">Fixed!</span> Contrasted Doc 1 (democracy + exclusions) vs. Doc 3 (coercive rearmament).</td>
+      </tr>
+      <tr class="row-miss">
+        <td><b>"Using the Table" SAQ</b></td>
+        <td>Lost SAQ 2a (0/1)</td>
+        <td><b>1 / 3 (lost 1a &amp; 1c)</b></td>
+        <td><span class="badge bad">Still Leaking</span> You now pull words from the table, but stop short of <i>explaining</i> with numbers &amp; concrete outcomes.</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 3. SAQ REVIEW -->
+<section class="card" id="saq">
+  <h2>3. Table-Only SAQ Review (1 / 3) — Why Points Were Lost &amp; How to Fix</h2>
+  <p class="note">Topic 7.6 / 7.7 / 7.8 · Time: <b>12 / 12 min</b> · All three parts required explicit evidence from the WWII Mobilization Table <b>plus</b> an explanation ("explain," not just "identify").</p>
+
+  <table>
+    <thead><tr><th>Part</th><th>Score</th><th>Strict AP Reader Assessment</th></tr></thead>
+    <tbody>
+      <tr class="row-miss">
+        <td><b>SAQ 1a</b><br><span class="note">U.S. vs. USSR mobilization contrast</span></td>
+        <td><span class="badge bad">0 / 1</span></td>
+        <td><b>Borderline miss (strict 0/1) — identified the contrast, did not explain it or cite enough USSR table detail.</b> You pulled two real table details for the U.S. (<i>private industry</i> and <i>Great Migration</i> labor), which is great progress! However, for the USSR you only wrote 7 words (<i>"central control from the government"</i>) with no second table detail (missing <b>~61% peak war GDP</b> vs. U.S. <b>~42%</b>, and <b>factories evacuated east of the Urals</b>), and you never added the <i>"how/why"</i> sentence explaining how a federal-contract partnership with private firms differed operationally from a total command economy under invasion.</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>SAQ 1b</b><br><span class="note">Factor in Germany or Japan defeat</span></td>
+        <td><span class="badge good">1 / 1</span></td>
+        <td><b>Earned 1/1!</b> Cites <b>firebombing</b> directly from Japan's table row, adds specific outside detail (<b>firebombing of Tokyo</b> and firestorm weather/casualties), and explains the causal mechanism: because WWII was a <b>total war</b> mobilizing the whole society, devastating civilians and cities crippled Japan's war effort.<br>
+        <b>Polish tip:</b> Pair firebombing with one more table anchor—e.g., Japan's <b>~76% peak war GDP</b> and <b>acute oil/steel blockade</b>—and note specifically how destroying Tokyo's urban workshops crippled war production alongside morale.</td>
+      </tr>
+      <tr class="row-miss">
+        <td><b>SAQ 1c</b><br><span class="note">Post-1945 geopolitical or economic consequence</span></td>
+        <td><span class="badge bad">0 / 1</span></td>
+        <td><b>Missed (0/1) — vague consequence, no specific post-1945 outcome, and no table figures.</b> Your opening sentence promises an <i>economic</i> consequence and mentions undamaged U.S. land vs. Soviet demographic loss, but your only stated consequence is <i>"gave them a slight disadvantage in the Cold War."</i> On the AP rubric, calling <b>24–27 million dead</b> and ruined western agriculture/infrastructure a <i>"slight disadvantage"</i> is both understated and too vague—you must name and explain a <b>specific post-1945 outcome</b> (e.g., U.S. global financial supremacy via the <b>Marshall Plan / Bretton Woods</b>, OR Soviet insistence on an <b>Eastern European buffer zone / Iron Curtain</b> to prevent future invasion).</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="miss-box">
+    <h3>Fix #1 — SAQ 1a (From "Identify" to Full 1/1 "Explain")</h3>
+    <div class="quote"><b>What you wrote:</b> "One contrast between how the United States and the Soviet Union mobilized their economies during World War II was that in the United States, it was mostly using private industry as well as the labor of free Black Americans through the Great Migration. On the other hand, in the Soviet Union, they used central control from the government."</div>
+    <p><b>Why it lost the point:</b> It only <i>names</i> the two sides (and barely describes the USSR), leaving out the table's GDP shares, the Ural factory evacuation, and the explanation of <i>how</i> the two mobilization systems differed.</p>
+    <p><b>How to answer next time:</b></p>
+    <ol class="checklist">
+      <li><b>Pull 2 table facts for State A AND 2 table facts for State B</b> (always grab the numbers column + the mechanism column!).</li>
+      <li><b>Explain the contrast with a "whereas / because" sentence</b> showing how the two economic systems worked differently in practice.</li>
+    </ol>
+    <div class="model"><b>Model 1/1 version:</b> "According to the table, the United States mobilized through a capitalist-state partnership, spending a peak of <b>~42% of GDP</b> by using <b>federal contracts to retool private industry</b> alongside <b>women and Great Migration labor</b> in undamaged cities. In contrast, the Soviet Union devoted a far heavier <b>~61% of GDP</b> under <b>central state directives</b> that forcibly <b>evacuated factories east of the Urals</b>. Whereas the U.S. relied on federal incentives to expand private production without home-front destruction, the USSR used total command-economy coercion simply to survive invasion."</div>
+  </div>
+
+  <div class="miss-box">
+    <h3>Fix #2 — SAQ 1c (Replace Vague "Disadvantage" with a Named Post-1945 Outcome)</h3>
+    <div class="quote"><b>What you wrote:</b> "One post-1945 economic consequence resulting from the war's uneven human and infrastructural costs was that because most of the war was fought in the Eastern Hemisphere, the U.S. had almost no fighting on its land. On the other hand, the Soviet Union suffered great demographic loss which gave them a slight disadvantage in the Cold War."</div>
+    <p><b>Why it lost the point:</b> It never names or explains an actual post-1945 economic or geopolitical consequence (like the Marshall Plan, Bretton Woods, or the Soviet Eastern Bloc buffer zone), and it omits the table's concrete human-loss figures.</p>
+    <p><b>How to answer next time:</b></p>
+    <ol class="checklist">
+      <li><b>Quote the exact table gap first:</b> U.S. <i>~418,000 dead + industrial boom / undamaged mainland cities</i> vs. USSR <i>~24–27 million dead + ruined western agriculture/infrastructure</i>.</li>
+      <li><b>Name ONE concrete post-1945 policy or institution</b> (e.g., <i>Marshall Plan</i>, <i>Bretton Woods / IMF &amp; World Bank</i>, or <i>Soviet satellite states in Eastern Europe</i>).</li>
+      <li><b>Close the causal loop:</b> Explain <i>how</i> the uneven damage directly caused that post-1945 outcome.</li>
+    </ol>
+    <div class="model"><b>Model 1/1 version (Economic):</b> "According to the table, the United States suffered relatively low casualties (<b>~418,000 dead</b>) and emerged with <b>undamaged mainland cities and an industrial boom</b>, whereas the Soviet Union lost <b>~24–27 million people</b> and saw its <b>western agriculture and infrastructure ruined</b> (alongside collapsed Axis cities). As a result, the United States emerged as the world's dominant creditor and industrial superpower after 1945, enabling it to shape the postwar global economy through the <b>Bretton Woods system</b> and fund Western European reconstruction via the <b>Marshall Plan (1947)</b> while rebuilding economies depended on U.S. capital."</div>
+  </div>
+</section>
+
+<!-- 4. DBQ REVIEW -->
+<section class="card" id="dbq">
+  <h2>4. Unit 7 DBQ Targeted Review — Sourcing &amp; Complexity (2 / 2)</h2>
+  <p class="note">Prompt: <i>Evaluate the extent to which the Great Depression and total war mobilization transformed the relationship between governments and ordinary citizens between c. 1929 and c. 1945.</i> · Time: <b>24 / 24 min</b> · Scored on Official Spring 2024 AP DBQ Rubric (only the 2 assigned rows).</p>
+
+  <table>
+    <thead><tr><th>Rubric Row</th><th>Score</th><th>Strict AP Reader Justification</th></tr></thead>
+    <tbody>
+      <tr class="row-ok">
+        <td><b>Sourcing / HIPP</b><br><span class="note">1 pt (2+ docs required)</span></td>
+        <td><span class="badge good">1 / 1</span></td>
+        <td><b>Earned 1/1 (2 of 3 credited)!</b> Both <b>Doc 1 (Purpose)</b> and <b>Doc 3 (POV)</b> clearly explained <i>how/why</i> the author's perspective or purpose shaped the document and mattered to the state-citizen argument. <b>Doc 7</b> did not earn credit because it was too generic ("a women") and mostly repeated content inside the letter—see the Doc-by-Doc audit below so all 3 stick next time!</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>Complexity</b><br><span class="note">1 pt</span></td>
+        <td><span class="badge good">1 / 1</span></td>
+        <td><b>Earned 1/1 (borderline-solid — major upgrade from Unit 6)!</b> You wrote a developed 9-sentence comparative paragraph that explicitly contrasted <b>two different political systems</b> (democratic U.S. New Deal relief preserving private enterprise while leaving Southern exclusions in <b>Doc 1</b> vs. authoritarian Nazi state-directed rearmament trading political freedom for steady wages in <b>Doc 3</b>). That demonstrates genuine nuance (similarity in expanded state intervention + sharp difference in methods/purposes).<br>
+        <b>How to make it 100% bulletproof on a full exam:</b> Your paragraph stayed strictly in the <i>1930s Great Depression</i> (Docs 1 &amp; 3) and repeated itself slightly in the final two sentences. Adding <b>total war (1939–1945)</b> via <b>Doc 5</b> (spending ratcheting up to 43%–68% GDP across all regimes) or <b>Doc 6</b> (colonial subjects in the 1943 Bengal Famine vs. sovereign citizens) plus a sharp final <b>"extent"</b> sentence locks in Complexity even with the strictest AP Reader.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>DBQ Sourcing (HIPP) — Document-by-Document Audit</h3>
+  <table>
+    <thead><tr><th>Document</th><th>Credited?</th><th>Feedback &amp; Precision Upgrade</th></tr></thead>
+    <tbody>
+      <tr class="row-ok">
+        <td><b>Doc 1</b><br><span class="note">Federal relief admin., 1935</span></td>
+        <td><span class="badge good">Yes (#1)</span></td>
+        <td><b>Strong Purpose + Historical Situation:</b> Correctly identifies the author's purpose (justifying the New Deal as a defense of capitalism during the Great Depression) and explains why that shapes the speech's framing (stabilizing democracy yet leaving marginalized Southern workers unprotected).<br>
+        <b>Quick polish:</b> Name the speaker's role (<i>a federal relief administrator broadcasting on the radio to reassure skeptical voters/Congress</i>).</td>
+      </tr>
+      <tr class="row-ok">
+        <td><b>Doc 3</b><br><span class="note">German trade paper, 1936</span></td>
+        <td><span class="badge good">Yes (#2)</span></td>
+        <td><b>Strong POV:</b> Correctly identifies the perspective (a pro-regime industrial trade publication under Nazi rule) and explains how that POV leads it to favor replacing independent unions with the Labor Front and treat lost political freedoms as a fair price for steady wages and output.<br>
+        <b>Quick polish:</b> Fix two minor typos (<i>"favored state-directed the replacement"</i> → <i>"favored the state-directed replacement"</i>; <i>"as a price steady wages"</i> → <i>"as a fair price for steady wages"</i>) and mention <i>Nazi press censorship</i>.</td>
+      </tr>
+      <tr class="row-miss">
+        <td><b>Doc 7</b><br><span class="note">Female machinist, Detroit 1943</span></td>
+        <td><span class="badge bad">No</span></td>
+        <td><b>Not credited — too generic + summarizes doc text.</b> Writing <i>"perspective of a women"</i> (typo: <i>a woman</i>) is too vague, and saying <i>"she experiences financial independence and unequal treatment"</i> just repeats facts already inside the letter.<br>
+        <b>How to fix Doc 7 into a guaranteed HIPP win:</b> Name her <b>specific role + audience</b>: <i>"Because the author is a <b>working-class female aircraft-plant machinist writing publicly to a Detroit hometown newspaper in 1943</b>, she appeals to community readers to claim equal wartime status and push back publicly against expectations that women would quietly give up factory jobs once male soldiers returned—showing that WWII mobilization empowered citizens to contest state and social limits."</i></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout blue" style="margin-top:14px">
+    <b>How to Upgrade Your Complexity Paragraph from "Good 1/1" to "Bulletproof 1/1":</b><br>
+    Keep your strong Doc 1 vs. Doc 3 democratic-vs.-authoritarian contrast, then replace the repetitive final two sentences with a <b>2-sentence total-war &amp; colonial extension</b>:
+    <div class="model" style="margin-top:8px"><b>Add-on closing sentences:</b> "As <b>Document 5</b> confirms, total war by 1943 pushed central government spending sharply higher across <i>every</i> regime (43% of GDP in the U.S. to 68% in Germany), proving the state's reach expanded universally—yet <b>Document 6</b> reveals a crucial imperial divide: while sovereign states like the U.S. and Mexico (Doc 4) expanded citizen welfare or labor mobilization, British colonial authorities prioritized wartime logistics over Bengali civilians during the 1943 famine. Therefore, the Great Depression and WWII transformed state-citizen relations to a <b>profound extent everywhere</b>, but expanded citizen rights selectively in democracies while deepening coercion in dictatorships and vulnerability in colonies."</div>
+  </div>
+</section>
+
+<!-- 5. FIX PLAN -->
+<section class="card" id="fixplan">
+  <h2>5. Weak Spots &amp; High-ROI Fix Plan</h2>
+  <p>You just proved you can <b>hit 100% on harder MCQs</b> and <b>earn both DBQ Sourcing and DBQ Complexity</b> under strict timing. Only <b>one remaining leak</b> kept you from 10/10:</p>
+
+  <ol class="checklist">
+    <li><b>Use the 3-Part "Table SAQ" Formula (ACE-T) on every <i>"Using the table"</i> prompt:</b>
+      <br>• <b>A — Anchor (2+ table facts):</b> Always cite <b>at least two details per state</b> from the table, including the <b>numbers column</b> (e.g., <i>~42% vs. ~61% GDP</i>; <i>~418,000 vs. ~24–27 million dead</i>).
+      <br>• <b>C — Concrete Outcome / Mechanism:</b> Never write vague phrases like <i>"slight disadvantage"</i> or stop at a 5-word label (<i>"central control"</i>). Name a specific historical policy, institution, or mechanism (<i>federal contracts vs. Ural evacuation</i>; <i>Marshall Plan / Bretton Woods / Eastern Bloc buffer zone</i>).
+      <br>• <b>E — Explain "How / Why":</b> Add one explicit causal or comparative bridge sentence using <i>"whereas," "because,"</i> or <i>"as a result"</i>.</li>
+    <li><b>Make your 3rd HIPP attempt count (so you always have a 3-for-3 safety net):</b> Never start with <i>"from the perspective of a woman / someone in X."</i> Always copy the <b>exact occupation + audience/format + date</b> from the source line (<i>female aircraft-plant machinist writing to a Detroit newspaper in 1943</i>) and explain <i>why</i> she wrote it to that audience rather than summarizing her paragraph.</li>
+    <li><b>Span the full prompt in DBQ Complexity:</b> Whenever a prompt covers two developments (e.g., <i>Great Depression AND total war</i>), make sure your Complexity paragraph touches <b>both</b> halves (e.g., 1930s Docs 1 &amp; 3 + WWII Doc 5 or Doc 6) and ends with a clear <b>"extent"</b> judgment.</li>
+    <li><b>30-second typo scan:</b> Catch quick slips like <i>"a women"</i> → <i>"a woman"</i>, <i>"state-directed the replacement"</i> → <i>"the state-directed replacement"</i>, and <i>"gender inequality unresolved"</i> → <i>"leaving gender inequality unresolved"</i>.</li>
+  </ol>
+
+  <div class="callout good">
+    <b>Bottom line:</b> This drill did its job—your <b>DBQ Sourcing (0/1 → 1/1)</b> and <b>DBQ Complexity (0/1 → 1/1)</b> both clicked! Apply the <b>ACE-T</b> formula to Table SAQs on your next full Unit 7/8/9 or mock exam, and you are set up for near-perfect scores across every section.
+  </div>
+</section>
+
+</div>
+</body>
+</html>

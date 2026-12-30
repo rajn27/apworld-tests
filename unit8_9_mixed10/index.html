@@ -1,0 +1,302 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AP World Units 8 &amp; 9 Combined Assessment (10 MCQ · 2 SAQ)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root{--bg:#f6f7f9;--panel:#ffffff;--ink:#1b2430;--muted:#5a6676;--rule:#d5dae2;--accent:#274a7c;--accent-ink:#ffffff;
+--soft:#e6edf7;--src-bg:#f0efe9;--src-ink:#2a2a26;--ok:#1c6b45;--warn:#8a5a00;--warn-bg:#fff3d6;
+--serif:'Source Serif 4',Georgia,'Times New Roman',serif;--sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161c;--panel:#1a2029;--ink:#e6eaf0;--muted:#98a3b3;--rule:#2f3844;
+--accent:#8fb2ea;--accent-ink:#10192a;--soft:#243249;--src-bg:#232620;--src-ink:#e4e3da;--ok:#6cc79a;--warn:#f0c15c;--warn-bg:#3a2f12;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12161c;--panel:#1a2029;--ink:#e6eaf0;--muted:#98a3b3;--rule:#2f3844;
+--accent:#8fb2ea;--accent-ink:#10192a;--soft:#243249;--src-bg:#232620;--src-ink:#e4e3da;--ok:#6cc79a;--warn:#f0c15c;--warn-bg:#3a2f12;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;margin:0;
+padding-block:0 4rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:46rem;margin:0 auto}
+header.top{padding:1.5rem 0 1rem;border-bottom:2px solid var(--ink)}
+header.top .kicker{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0}
+header.top h1{font-family:var(--serif);font-size:1.7rem;line-height:1.2;margin:.2rem 0 .4rem;text-wrap:balance}
+header.top p{margin:.2rem 0;color:var(--muted);font-size:.95rem}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);
+display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;padding:.5rem 0;font-size:.88rem}
+.bar .grow{flex:1;min-width:0}
+.bar b{font-variant-numeric:tabular-nums}
+.saved{color:var(--ok)}
+.timer-warn{background:var(--warn-bg);color:var(--warn);padding:.15rem .5rem;border-radius:4px}
+section.part{margin-top:2rem}
+section.part>h2{font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid var(--rule);padding-bottom:.35rem}
+.setnote{font-size:.85rem;color:var(--muted);margin:1.6rem 0 .4rem;font-weight:600}
+.stim{background:var(--src-bg);color:var(--src-ink);font-family:var(--serif);font-size:1.02rem;line-height:1.6;border:1px solid var(--rule);
+border-radius:4px;padding:.9rem 1.1rem;margin:0 0 .8rem}
+.stim p{margin:.5rem 0}.stim .src{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin-top:.7rem;border-top:1px solid var(--rule);padding-top:.5rem}
+.stim .src-head{font-family:var(--sans);font-weight:700;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin:.8rem 0 .2rem}
+.attr{display:block;font-family:var(--sans);font-size:.82rem;color:var(--muted);margin-top:.3rem}
+.q{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:.9rem 1rem;margin:.7rem 0}
+.q .stem{margin:0 0 .6rem;font-weight:600}
+.q .num{display:inline-block;min-width:2rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.q .tag{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-left:.4rem}
+.opt{display:flex;gap:.6rem;align-items:flex-start;padding:.5rem .6rem;border:1px solid transparent;border-radius:5px;cursor:pointer;margin:.15rem 0}
+.opt:hover{background:var(--soft)}
+.opt input{margin-top:.3rem;accent-color:var(--accent)}
+.opt .l{font-weight:700;min-width:1.1rem}
+.opt:has(input:checked){background:var(--soft);border-color:var(--accent)}
+.opt:focus-within{outline:2px solid var(--accent);outline-offset:1px}
+.clear{font-size:.78rem;background:none;border:none;color:var(--muted);text-decoration:underline;cursor:pointer;padding:.2rem 0;margin-top:.3rem}
+.saq{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:1rem;margin:1rem 0}
+.saq h3{margin:.1rem 0 .6rem;font-size:1.05rem}
+.saq label{display:block;font-weight:600;margin:.9rem 0 .3rem}
+textarea{width:100%;box-sizing:border-box;min-height:5.5rem;font:inherit;line-height:1.45;color:var(--ink);background:var(--bg);
+border:1px solid var(--rule);border-radius:5px;padding:.6rem;resize:vertical}
+textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.hint{font-size:.82rem;color:var(--muted);font-weight:400}
+.tbl-wrap{overflow-x:auto;margin:.4rem 0 .8rem}
+table{border-collapse:collapse;min-width:20rem;width:100%;font-size:.93rem}
+caption{text-align:left;font-weight:600;padding-bottom:.4rem}
+th,td{border:1px solid var(--rule);padding:.4rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.actions{margin-top:2rem;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:1rem}
+button.primary{background:var(--accent);color:var(--accent-ink);border:none;border-radius:5px;padding:.7rem 1.2rem;font:inherit;font-weight:600;cursor:pointer}
+button.primary:focus-visible,button.ghost:focus-visible,.clear:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.ghost{background:none;border:1px solid var(--rule);color:var(--ink);border-radius:5px;padding:.6rem 1rem;font:inherit;cursor:pointer;margin-left:.4rem}
+#out{display:none;margin-top:.8rem}
+#status{margin:.6rem 0 0;font-size:.9rem}
+@media (max-width:480px){header.top h1{font-size:1.4rem}.opt{padding:.5rem .3rem}button.ghost{margin:.4rem 0 0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.prompt{background:var(--soft);border-left:4px solid var(--accent);padding:.8rem 1rem;margin:.8rem 0;font-weight:600;font-size:1.05rem}
+.doc-h{font-family:var(--sans);font-weight:700;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;margin:0 0 .3rem}
+details.rub{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:.6rem 1rem;margin:.8rem 0}
+details.rub summary{cursor:pointer;font-weight:600}
+details.rub ul{margin:.5rem 0 .2rem;padding-left:1.1rem}
+details.rub li{margin:.25rem 0;font-size:.93rem}
+textarea.essay{min-height:24rem}
+.wc{font-size:.85rem;color:var(--muted);margin:.3rem 0 0;font-variant-numeric:tabular-nums}
+
+html,body{overscroll-behavior-y:contain}
+.statement{font-size:1.02rem;margin:.8rem 0}
+ul.do{margin:.5rem 0 .8rem;padding-left:1.2rem}
+ul.do li{margin:.3rem 0}
+textarea.essay{min-height:24rem}
+.sec-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem}
+.sec-timer{display:inline-flex;align-items:center;gap:.45rem;font-size:.9rem;font-variant-numeric:tabular-nums;background:var(--soft,#e9eef7);padding:.25rem .6rem;border-radius:6px}
+.sec-timer.over{background:#fbe6e1;color:#a8321f;font-weight:700}
+.bar-timer{display:inline-flex;align-items:center;font-weight:700;font-variant-numeric:tabular-nums;background:var(--soft,#e9eef7);color:var(--accent,#274a7c);padding:.2rem .55rem;border-radius:5px}
+.bar-timer.over{background:#fbe6e1;color:#a8321f}
+.tbtn{font:600 .8rem/1 var(--sans,system-ui);padding:.3rem .65rem;border:1px solid currentColor;border-radius:4px;background:transparent;color:inherit;cursor:pointer}
+.strict-toggle{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;cursor:pointer}
+.locked{opacity:.65}
+.stim-img{margin:.6rem 0;text-align:center}.stim-img img{max-width:100%;height:auto;border:1px solid var(--line,#d9d7cf);border-radius:4px}.stim-img figcaption{font-size:.82rem;color:var(--muted,#5d6675);margin-top:.3rem}
+</style>
+</head><body><div class="wrap">
+<header class="top">
+<p class="kicker">AP World History: Modern · Unit 8 (Cold War &amp; Decolonization) &amp; Unit 9 (Globalization) · c. 1900 – present</p>
+<h1>AP World Units 8 &amp; 9 Combined Assessment (10 MCQ · 2 SAQ)</h1>
+<p>10 MCQ (10 pts), 2 SAQ (6 pts). Total 16 raw points. Version v1-2026-12-30.</p>
+<p>Use the section countdown timers below. Click <b>Pause timer</b> in the top bar anytime to take a break or split the test across days—your answers and remaining time save automatically on this device. Toggle <b>Strict lock at 0:00</b> to lock a section when its timer reaches 0:00.</p>
+</header>
+<div class="bar" role="status">
+  <span class="grow"><span id="saved" class="saved">Progress saved on this device</span></span>
+  <span id="bar-timer" class="bar-timer" style="display:none"></span>
+  <button type="button" class="tbtn" id="pause-all" disabled>Timer paused</button>
+  <label class="strict-toggle"><input type="checkbox" id="strict-mode"> Strict lock at 0:00</label>
+  <span>Unanswered MCQ: <b id="unans">10</b></span><span>SAQ: <b id="saqdone">0/6</b></span>
+  <span>Elapsed: <b id="clock">0 min</b></span>
+</div>
+<section class="part" id="sec-mcq" data-sec="mcq"><div class="sec-head"><h2>Part A · Multiple Choice (10 points)</h2><div class="sec-timer"><span id="t-mcq">10:00</span><button type="button" class="tbtn" data-sec="mcq">Start</button></div></div><p class="setnote">Questions 1-3 refer to the passage below.</p><div class="stim" role="region" aria-label="Source: Cold War Alliances, Decolonization, and Postcolonial State-Building (1947–1975)"><p>Between 1947 and 1975, the dismantling of overseas European empires unfolded directly inside the geopolitical rivalry between the United States and the Soviet Union. In Washington and Moscow, strategists viewed newly independent nations across Asia, Africa, and the Middle East less as autonomous societies than as contested arenas for ideological alignment, military bases, and strategic raw materials. Superpower aid packages—ranging from hydroelectric loans and agricultural credit to jet fighters and military advisers—frequently tied domestic economic planning to Cold War loyalty. Yet nationalist leaders from New Delhi to Cairo and Accra refused to accept a simple binary choice. Gathering in multilateral forums across the postcolonial world, they argued that political sovereignty meant little if former imperial powers or superpower blocs continued to dictate commodity prices and foreign policy. At home, postcolonial governments confronted daunting structural legacies: rail networks engineered for raw-material export rather than internal integration, arbitrary colonial borders dividing linguistic and religious communities, and acute shortages of domestic capital. Whether independence arrived through constitutional negotiation or protracted guerrilla warfare, new states routinely turned to state-owned enterprises, protective tariffs, and centralized five-year plans in hopes of building industrial self-sufficiency.</p><div class="src">Adapted from a world-history synthesis of decolonization and Cold War diplomacy, composed for this assessment (1947–1975)</div></div><div class="q" id="q1"><p class="stem"><span class="num">1.</span>Which Cold War development most directly exemplifies the dynamic described in the passage in which superpower aid and military support pulled regional conflicts into bipolar rivalry?</p><label class="opt"><input type="radio" name="q1" value="A"><span class="l">A</span><span>Members of the Non-Aligned Movement established a joint military alliance in Bandung to expel both superpowers from Asia.</span></label><label class="opt"><input type="radio" name="q1" value="B"><span class="l">B</span><span>Western European states created the European Coal and Steel Community to coordinate industrial output and prevent renewed war.</span></label><label class="opt"><input type="radio" name="q1" value="C"><span class="l">C</span><span>European powers partitioned Ottoman Arab territories into League of Nations mandates to secure oil concessions and sea lanes.</span></label><label class="opt"><input type="radio" name="q1" value="D"><span class="l">D</span><span>United States and Soviet backing of rival Korean and Vietnamese governments turned regional wars into major proxy conflicts.</span></label><button type="button" class="clear" data-q="1">Clear answer</button></div><div class="q" id="q2"><p class="stem"><span class="num">2.</span>All of the following developments are factually accurate regarding decolonization after 1945. Which development best explains why independence in territories such as Algeria and Kenya involved protracted armed conflict rather than peaceful constitutional transfer?</p><label class="opt"><input type="radio" name="q2" value="A"><span class="l">A</span><span>Britain negotiated constitutional independence for the Gold Coast in 1957 under Kwame Nkrumah&#x27;s Convention People&#x27;s Party.</span></label><label class="opt"><input type="radio" name="q2" value="B"><span class="l">B</span><span>The United Nations General Assembly passed resolutions affirming the principle of self-determination for non-self-governing territories.</span></label><label class="opt"><input type="radio" name="q2" value="C"><span class="l">C</span><span>India and Pakistan experienced mass refugee migrations and communal violence immediately following the 1947 British partition.</span></label><label class="opt"><input type="radio" name="q2" value="D"><span class="l">D</span><span>Substantial European settler populations controlled prime farmland and lobbied metropolitan governments to block majority rule.</span></label><button type="button" class="clear" data-q="2">Clear answer</button></div><div class="q" id="q3"><p class="stem"><span class="num">3.</span>Which postcolonial policy best illustrates how newly independent leaders sought to overcome the &#x27;daunting structural legacies&#x27; of colonial economies described in the passage?</p><label class="opt"><input type="radio" name="q3" value="A"><span class="l">A</span><span>Japan&#x27;s postwar government dismantled zaibatsu conglomerates under United States occupation while adopting a pacifist constitution.</span></label><label class="opt"><input type="radio" name="q3" value="B"><span class="l">B</span><span>Newly independent India abolished protective tariffs in 1948 to invite unrestricted British investment in textile manufacturing.</span></label><label class="opt"><input type="radio" name="q3" value="C"><span class="l">C</span><span>Gamal Abdel Nasser nationalized the Suez Canal and directed state funds toward land reform and the Aswan High Dam in Egypt.</span></label><label class="opt"><input type="radio" name="q3" value="D"><span class="l">D</span><span>South Africa&#x27;s National Party enacted apartheid statutes restricting Black residence, pass movement, and political participation.</span></label><button type="button" class="clear" data-q="3">Clear answer</button></div><p class="setnote">Questions 4-5 refer to the passage below.</p><div class="stim" role="region" aria-label="Source: Challenges to Established Regimes and the Collapse of the Soviet Bloc (1968–1991)"><p>During the final two decades of the Cold War, established political orders on both sides of the geopolitical divide faced mounting internal dissent and economic exhaustion. Across Western Europe, North America, and parts of Latin America, student demonstrators, civil rights organizers, and antiwar activists challenged state authority, racial hierarchy, and military intervention abroad, while liberation movements in southern Africa combined mass strikes, international boycotts, and armed struggle against white-minority rule. Inside the Soviet sphere, centralized industrial planning had rebuilt heavy metallurgy after 1945 but proved increasingly rigid when confronted with consumer-goods shortages, stagnant agricultural yields, and the rising costs of microelectronics and military parity. Protracted intervention in Afghanistan drained Soviet fiscal reserves and eroded public confidence at home. Meanwhile, independent labor unions in Eastern Europe and nationalist fronts within the Baltic and Caucasian republics began mobilizing openly once Moscow signaled that it would no longer dispatch tanks to prop up unpopular satellite regimes. Attempts to salvage socialism through political openness and partial market restructuring instead exposed deep structural fractures, accelerating a wave of largely peaceful transitions across Eastern Europe before culminating in the dissolution of the Soviet Union itself.</p><div class="src">Adapted from a historical overview of late-Cold War protest and Soviet reform, composed for this assessment (1968–1991)</div></div><div class="q" id="q4"><p class="stem"><span class="num">4.</span>How did anti-apartheid resistance in South Africa during the 1960s–1980s compare with the civil rights movement in the United States during the 1950s–1960s?</p><label class="opt"><input type="radio" name="q4" value="A"><span class="l">A</span><span>Both mobilized boycotts and mass protests against legal racial segregation, though South African resistance also adopted armed struggle.</span></label><label class="opt"><input type="radio" name="q4" value="B"><span class="l">B</span><span>South Africa ended minority rule through federal judicial rulings in 1965, whereas United States segregation persisted into the 1990s.</span></label><label class="opt"><input type="radio" name="q4" value="C"><span class="l">C</span><span>United States civil rights leaders relied on Soviet military aid, whereas the African National Congress secured early backing from the United States.</span></label><label class="opt"><input type="radio" name="q4" value="D"><span class="l">D</span><span>Neither movement attracted international media coverage because Cold War censorship prevented foreign journalists from reporting on domestic protests.</span></label><button type="button" class="clear" data-q="4">Clear answer</button></div><div class="q" id="q5"><p class="stem"><span class="num">5.</span>Which combination of factors best explains why Mikhail Gorbachev&#x27;s reforms unintentionally accelerated the collapse of the Soviet Union between 1985 and 1991?</p><label class="opt"><input type="radio" name="q5" value="A"><span class="l">A</span><span>Deng Xiaoping&#x27;s Four Modernizations dismantled the Chinese Communist Party and ended single-party rule across China after 1989.</span></label><label class="opt"><input type="radio" name="q5" value="B"><span class="l">B</span><span>Khrushchev&#x27;s Secret Speech triggered the 1956 Hungarian Uprising, which Soviet tanks crushed to preserve Warsaw Pact unity.</span></label><label class="opt"><input type="radio" name="q5" value="C"><span class="l">C</span><span>The 1975 Helsinki Accords dissolved the Warsaw Pact and recognized immediate independence for Poland, Hungary, and East Germany.</span></label><label class="opt"><input type="radio" name="q5" value="D"><span class="l">D</span><span>Glasnost unleashed suppressed Baltic and ethnic nationalism while perestroika disrupted Soviet central planning without stable markets.</span></label><button type="button" class="clear" data-q="5">Clear answer</button></div><p class="setnote">Questions 6-8 refer to the table below.</p><div class="stim" role="region" aria-label="Source: Global Agricultural, Environmental, and Trade Indicators (1960–2005)"><div class="tbl-wrap"><table><caption>Selected Indicators of Technological, Environmental, and Economic Change (1960–2005)</caption><thead><tr><th>Indicator / Region</th><th>c. 1960–1970 Baseline</th><th>c. 1995–2005 Level</th><th>Key Historical Driver</th></tr></thead><tbody><tr><td>Wheat &amp; Rice Yields (India &amp; Mexico)</td><td>Frequent regional food deficits; traditional seed varieties</td><td>More than doubled per hectare; national grain self-sufficiency</td><td>High-yield dwarf seeds, synthetic fertilizers, and expanded irrigation</td></tr><tr><td>Global Fossil-Fuel CO2 Emissions</td><td>~9.4 billion metric tons / year (1960)</td><td>~29.0 billion metric tons / year (2005)</td><td>Industrial expansion in Western, East Asian, and emerging economies</td></tr><tr><td>Tropical Forest Cover (Amazon &amp; SE Asia)</td><td>Extensive primary canopy; low commercial logging</td><td>Rapid net annual clearance across frontier basins</td><td>Cattle ranching, palm-oil and soy plantations, and timber exports</td></tr><tr><td>East &amp; Southeast Asian Share of World Manufactured Exports</td><td>Under 5% (mostly raw commodities &amp; light textiles)</td><td>Over 25% (electronics, apparel, machinery, and autos)</td><td>Export-oriented industrialization, Special Economic Zones, &amp; WTO access</td></tr></tbody></table></div><div class="src">Compiled from historical FAO agricultural records, carbon-budget series, and WTO trade estimates, 1960–2005 (for assessment use)</div></div><div class="q" id="q6"><p class="stem"><span class="num">6.</span>Which unintended social or environmental consequence frequently accompanied the agricultural gains shown in the first row of the table?</p><label class="opt"><input type="radio" name="q6" value="A"><span class="l">A</span><span>Global human population declined sharply after 1970 as mechanized tractors displaced urban factory workers across South Asia.</span></label><label class="opt"><input type="radio" name="q6" value="B"><span class="l">B</span><span>European colonial ministries forced Indian and Mexican peasants to abandon food crops entirely in favor of opium and rubber estates.</span></label><label class="opt"><input type="radio" name="q6" value="C"><span class="l">C</span><span>International grain trade halted during the 1980s after the World Trade Organization banned cross-border shipments of hybrid wheat.</span></label><label class="opt"><input type="radio" name="q6" value="D"><span class="l">D</span><span>Small-scale farmers struggled to buy chemical inputs while heavy irrigation depleted regional aquifers and caused soil runoff.</span></label><button type="button" class="clear" data-q="6">Clear answer</button></div><div class="q" id="q7"><p class="stem"><span class="num">7.</span>How did the environmental trends documented in the second and third rows of the table shape international diplomacy around 1997–2005?</p><label class="opt"><input type="radio" name="q7" value="A"><span class="l">A</span><span>Rapid tropical deforestation halted global cattle and soy exports after 1990 as multinational agribusiness withdrew from Latin America.</span></label><label class="opt"><input type="radio" name="q7" value="B"><span class="l">B</span><span>The Montreal Protocol eliminated fossil-fuel power plants worldwide by 1995, stabilizing global atmospheric carbon levels before 2000.</span></label><label class="opt"><input type="radio" name="q7" value="C"><span class="l">C</span><span>Treaties such as the Kyoto Protocol exposed tensions between curbing carbon emissions and preserving economic growth in developing states.</span></label><label class="opt"><input type="radio" name="q7" value="D"><span class="l">D</span><span>The League of Nations imposed naval blockades on Brazil and Indonesia to enforce mandatory reforestation quotas across tropical basins.</span></label><button type="button" class="clear" data-q="7">Clear answer</button></div><div class="q" id="q8"><p class="stem"><span class="num">8.</span>All of the following economic developments are factually accurate for the late twentieth century. Which policy most closely paralleled China&#x27;s use of Special Economic Zones to drive the export shift shown in the table&#x27;s final row?</p><label class="opt"><input type="radio" name="q8" value="A"><span class="l">A</span><span>The Organization of the Petroleum Exporting Countries restricted crude oil shipments in 1973 to protest Western military support for Israel.</span></label><label class="opt"><input type="radio" name="q8" value="B"><span class="l">B</span><span>Cuba preserved a centralized socialist economy during the 1990s &#x27;Special Period&#x27; after losing subsidized Soviet oil and sugar trade.</span></label><label class="opt"><input type="radio" name="q8" value="C"><span class="l">C</span><span>European states signed the Maastricht Treaty in 1992 to establish the European Union and lay the groundwork for a shared currency.</span></label><label class="opt"><input type="radio" name="q8" value="D"><span class="l">D</span><span>South Korea, Taiwan, and Singapore promoted export-oriented manufacturing by combining state industrial credit with openness to foreign trade.</span></label><button type="button" class="clear" data-q="8">Clear answer</button></div><p class="setnote">Questions 9-10 refer to the passage below.</p><div class="stim" role="region" aria-label="Source: Human Rights, Social Reform, and Globalized Culture (1948–2005)"><p>Alongside rapid economic integration in the second half of the twentieth century, transnational networks reshaped debates over individual rights, gender equality, and cultural identity. Following the atrocities of World War II, international charters articulated universal standards for political liberty, racial equality, and women's access to education and employment, giving local reformers legal and moral leverage against entrenched discrimination. Grassroots organizations—from environmental coalitions in Kenya and India to indigenous rights advocates in Latin America and feminist collectives worldwide—linked community grievances to global conferences and nongovernmental networks. At the same time, satellite television, jet travel, and the early commercial internet dramatically lowered the cost of circulating films, music, sports, and consumer brands across national borders. American fast-food chains and Hollywood studios gained global visibility, yet cultural exchange rarely flowed in a single direction: South Asian cinema, Jamaican reggae, Japanese animation, and international football tournaments built massive cross-continental followings. Even so, the spread of globalized media and secular consumerism provoked sharp cultural pushback among movements seeking to defend religious traditions, local languages, and national sovereignty from perceived Western dominance.</p><div class="src">Adapted from a world-history synthesis of postwar rights movements and cultural globalization, composed for this assessment (1948–2005)</div></div><div class="q" id="q9"><p class="stem"><span class="num">9.</span>Which historical development best illustrates the pattern described in the passage in which international charters and grassroots networks expanded formal rights after 1945?</p><label class="opt"><input type="radio" name="q9" value="A"><span class="l">A</span><span>The Bretton Woods Conference established the International Monetary Fund to stabilize postwar exchange rates and balance-of-payments lending.</span></label><label class="opt"><input type="radio" name="q9" value="B"><span class="l">B</span><span>Women&#x27;s organizations invoked the UN Universal Declaration of Human Rights to press for legal equality and broader educational access.</span></label><label class="opt"><input type="radio" name="q9" value="C"><span class="l">C</span><span>International treaties abolished caste, gender, and racial wage gaps across every United Nations member state by the late 1970s.</span></label><label class="opt"><input type="radio" name="q9" value="D"><span class="l">D</span><span>Enlightenment salons in eighteenth-century Paris circulated pamphlets demanding the abolition of aristocratic tax exemptions in France.</span></label><button type="button" class="clear" data-q="9">Clear answer</button></div><div class="q" id="q10"><p class="stem"><span class="num">10.</span>Which example best reflects the passage&#x27;s point that late-twentieth-century cultural globalization produced both multidirectional exchange and local backlash?</p><label class="opt"><input type="radio" name="q10" value="A"><span class="l">A</span><span>Postwar Japanese corporations adopted just-in-time inventory management to raise automobile assembly efficiency for North American exports.</span></label><label class="opt"><input type="radio" name="q10" value="B"><span class="l">B</span><span>The spread of satellite television erased regional languages across Asia and Latin America as viewers watched exclusively English-language broadcasts.</span></label><label class="opt"><input type="radio" name="q10" value="C"><span class="l">C</span><span>Global audiences embraced the FIFA World Cup and Korean pop music, while France and Iran enacted quotas or bans on foreign media.</span></label><label class="opt"><input type="radio" name="q10" value="D"><span class="l">D</span><span>European missionaries translated Christian scriptures into vernacular languages across coastal Africa during the nineteenth-century Scramble for Africa.</span></label><button type="button" class="clear" data-q="10">Clear answer</button></div></section>
+<section class="part" id="sec-saq" data-sec="saq"><div class="sec-head"><h2>Part B · Short Answer (2 questions, 6 points)</h2><div class="sec-timer"><span id="t-saq">26:00</span><button type="button" class="tbtn" data-sec="saq">Start</button></div></div><p class="hint">Each lettered part is worth 1 point. Answer all three parts of each question.</p><div class="saq"><h3>SAQ 1 · Data Table: Postcolonial &amp; Industrializing Economies (1955–2005)</h3><div class="stim" role="region" aria-label="Source: SAQ 1 · Data Table: Postcolonial &amp; Industrializing Economies (1955–2005)"><div class="tbl-wrap"><table><caption>Economic Models and Global Integration in Selected States (1955–2005)</caption><thead><tr><th>State</th><th>Primary Economic Strategy (c. 1955–1975)</th><th>Major Policy Shift (c. 1975–2005)</th><th>Manufacturing &amp; Trade Outcome by 2005</th></tr></thead><tbody><tr><td>India</td><td>Five-Year Plans, state-owned heavy industry, high tariffs</td><td>1991 market liberalization, lower tariffs, foreign investment</td><td>Rapid growth in IT services, pharmaceuticals, &amp; private industry</td></tr><tr><td>South Korea</td><td>State-backed chaebol firms pivoting to export manufacturing</td><td>High-tech electronics/autos &amp; deeper OECD/global integration</td><td>Transitioned from low-income agrarian economy to major exporter</td></tr><tr><td>Egypt</td><td>Nasser&#x27;s Arab socialism, Suez nationalization, land reform</td><td>Sadat&#x27;s Infitah (1974) &amp; 1980s–1990s IMF-linked privatization</td><td>Expanded private tourism/trade alongside rising urban inequality</td></tr><tr><td>China</td><td>Centralized command economy &amp; rural communes (Mao era)</td><td>Deng Xiaoping&#x27;s reforms, SEZs, &amp; WTO accession (2001)</td><td>Became world&#x27;s leading low-cost &amp; electronics manufacturing hub</td></tr></tbody></table></div><div class="src">Compiled from comparative economic history data on postcolonial and East Asian development, 1955–2005 (for assessment use)</div></div><label for="SAQ1a">(a) Describe ONE broad economic pattern or shift shown in the table between 1955 and 2005.</label><textarea class="ans" id="SAQ1a" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea><label for="SAQ1b">(b) Explain ONE historical factor from the Cold War or decolonization era (c. 1945–1980) that accounts for why many states initially adopted the state-led policies shown in the 1955–1975 column.</label><textarea class="ans" id="SAQ1b" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea><label for="SAQ1c">(c) Explain ONE global economic or social consequence of the late-twentieth-century shift toward market-oriented or export-driven policies shown in the table.</label><textarea class="ans" id="SAQ1c" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea></div><div class="saq"><h3>SAQ 2 · Secondary Source: The Post-Cold War World &amp; Globalization (1989–2005)</h3><div class="stim" role="region" aria-label="Source: SAQ 2 · Secondary Source: The Post-Cold War World &amp; Globalization (1989–2005)"><p>When the Berlin Wall fell in 1989 and the Soviet Union dissolved two years later, many Western commentators predicted a seamless global convergence around liberal democracy and open markets. Over the next fifteen years, trade treaties, container shipping, and digital networks did indeed knit distant factories, banks, and consumers together at an unprecedented pace. Yet the post-Cold War order proved far more fractured than those early forecasts imagined. While multinational corporations and financial hubs reaped vast efficiencies from cross-border deregulation, displaced industrial workers, indebted agrarian communities, and regional activists mobilized to challenge institutions they viewed as unaccountable. At the same time, the end of superpower restraint coincided with resurgent ethnic nationalism and transnational religious extremism, proving that tighter global connectivity could intensify local grievances just as easily as it erased borders.</p><div class="src">Adapted from a secondary historical essay on globalization after the Cold War, composed for this assessment (1989–2005)</div></div><label for="SAQ2a">(a) Identify ONE argument the author makes about the global consequences of the end of the Cold War.</label><textarea class="ans" id="SAQ2a" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea><label for="SAQ2b">(b) Explain ONE specific historical development between 1980 and 2005 that supports the author&#x27;s claim about accelerating global economic connectivity.</label><textarea class="ans" id="SAQ2b" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea><label for="SAQ2c">(c) Explain ONE specific historical example between 1980 and 2005 that illustrates resistance or backlash against globalization or the post-Cold War order.</label><textarea class="ans" id="SAQ2c" rows="4" placeholder="Type your answer in your own words (1-3 sentences)."></textarea></div></section>
+
+
+<div class="actions">
+  <p style="margin:0 0 .7rem"><b>When you finish:</b> press <b>Email answers</b> to open a pre-filled email, or press <b>Copy answers</b> and paste them into an email or chat.</p>
+  <button type="button" class="primary" id="copy">Copy answers</button>
+  <button type="button" class="primary" id="email">Email answers</button>
+  <button type="button" class="ghost" id="show">Show answers as text</button>
+  <p id="status" role="status"></p>
+  <textarea id="out" readonly aria-label="Answer text to copy" rows="10"></textarea>
+</div>
+</div>
+<script>
+(function(){
+var KEY="ap_world_unit8_9_mixed10_v1",TEST="ap_world_unit8_9_mixed10",VER="v1-2026-12-30",NQ=10,SAQ=["SAQ1", "SAQ2"],ESS=[],LIMITS={"mcq": 10, "saq": 26};
+function load(){try{return JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){return {}}}
+function save(s){try{localStorage.setItem(KEY,JSON.stringify(s));return true}catch(e){return false}}
+var st=load();
+if(!st.secSec)st.secSec={};
+if(typeof st.strict!=="boolean")st.strict=false;
+var activeSec=null,runStart=0,runBase=0,lastSaveAt=0,rafPending=false;
+function el(i){return document.getElementById(i)}
+function words(t){var m=(t||"").trim().match(/\S+/g);return m?m.length:0}
+function fmt(sec){var neg=sec<0,a=Math.abs(Math.round(sec)),m=Math.floor(a/60),s=a%60;return (neg?"-":"")+m+":"+(s<10?"0":"")+s}
+function currentUsed(sec){
+  if(activeSec===sec)return runBase+(Date.now()-runStart)/1000;
+  return st.secSec[sec]||0;
+}
+function syncActive(){
+  if(!activeSec)return;
+  st.secSec[activeSec]=currentUsed(activeSec);
+}
+function startSec(sec){
+  if(!sec||!LIMITS[sec])return;
+  if(activeSec===sec)return;
+  if(activeSec)syncActive();
+  activeSec=sec;
+  runBase=st.secSec[sec]||0;
+  runStart=Date.now();
+  st.runningSec=sec;st.runningStart=runStart;st.runningBase=runBase;
+  lastSaveAt=runStart;
+  save(st);
+  renderTimers();
+}
+function pauseSec(msg){
+  if(activeSec)syncActive();
+  activeSec=null;
+  delete st.runningSec;delete st.runningStart;delete st.runningBase;
+  lastSaveAt=Date.now();
+  save(st);
+  renderTimers();
+  if(msg&&el("saved"))el("saved").textContent=msg;
+}
+function collect(){
+  var a={};for(var n=1;n<=NQ;n++){var c=document.querySelector('input[name="q'+n+'"]:checked');a[n]=c?c.value:""}
+  var s={};SAQ.forEach(function(id){["a","b","c"].forEach(function(p){var t=el(id+p);s[id+p]=t?t.value:""})});
+  var e={};ESS.forEach(function(id){var t=el(id);e[id]=t?t.value:""});
+  return {mcq:a,saq:s,essay:e};
+}
+function applyLock(sec,locked){
+  var box=el("sec-"+sec);if(!box)return;
+  box.classList.toggle("locked",locked);
+  box.querySelectorAll("input,textarea,button.clear").forEach(function(ctrl){ctrl.disabled=locked});
+}
+function renderTimers(){
+  var tot=0;
+  Object.keys(LIMITS).forEach(function(sec){
+    var used=currentUsed(sec),lim=LIMITS[sec]*60,rem=lim-used;
+    tot+=used;
+    var span=el("t-"+sec);if(!span)return;
+    span.textContent=fmt(rem);
+    var wrap=span.parentElement;
+    if(wrap)wrap.classList.toggle("over",rem<=0);
+    var btn=document.querySelector('.tbtn[data-sec="'+sec+'"]');
+    if(btn)btn.textContent=(activeSec===sec)?"Pause":(used>0?"Resume":"Start");
+    applyLock(sec, st.strict && rem<=0);
+  });
+  var bt=el("bar-timer");
+  if(bt){
+    if(activeSec&&LIMITS[activeSec]){
+      var arem=LIMITS[activeSec]*60-currentUsed(activeSec);
+      bt.style.display="inline-flex";
+      bt.textContent=activeSec.toUpperCase()+" "+fmt(arem);
+      bt.classList.toggle("over",arem<=0);
+    }else{
+      bt.style.display="none";
+    }
+  }
+  var cl=el("clock");if(cl)cl.textContent=Math.round(tot/60)+" min";
+  var pb=el("pause-all");
+  if(pb){
+    pb.disabled=!activeSec;
+    pb.textContent=activeSec?("Pause "+activeSec.toUpperCase()+" timer"):"Timer paused";
+  }
+}
+function scheduleRender(){
+  if(!activeSec||rafPending)return;
+  rafPending=true;
+  requestAnimationFrame(function(){rafPending=false;renderTimers()});
+}
+function refresh(){
+  var c=collect(),un=0;for(var n=1;n<=NQ;n++){if(!c.mcq[n])un++}
+  if(el("unans"))el("unans").textContent=un;
+  var done=0,tot=0;for(var k in c.saq){tot++;if(c.saq[k].trim())done++}
+  if(el("saqdone"))el("saqdone").textContent=done+"/"+tot;
+  ESS.forEach(function(id){var w=words(c.essay[id]);if(el(id+"wc"))el(id+"wc").textContent=w+" words";if(el(id.toLowerCase()+"bar"))el(id.toLowerCase()+"bar").textContent=w});
+}
+function persist(){
+  if(activeSec)syncActive();
+  var c=collect();st.mcq=c.mcq;st.saq=c.saq;st.essay=c.essay;
+  var ok=save(st);
+  lastSaveAt=Date.now();
+  el("saved").textContent=ok?"Progress saved on this device":"Not saved (storage unavailable). Copy answers before closing.";
+  refresh();
+}
+function restore(){
+  if(st.mcq){for(var n in st.mcq){if(st.mcq[n]){var r=document.querySelector('input[name="q'+n+'"][value="'+st.mcq[n]+'"]');if(r)r.checked=true}}}
+  if(st.saq){for(var k in st.saq){var t=el(k);if(t)t.value=st.saq[k]}}
+  if(st.essay){ESS.forEach(function(id){if(st.essay[id]&&el(id))el(id).value=st.essay[id]})}
+  var stog=el("strict-mode");if(stog)stog.checked=!!st.strict;
+  if(st.runningSec&&LIMITS[st.runningSec]&&st.runningStart&&(Date.now()-st.runningStart)<30000){
+    activeSec=st.runningSec;runBase=st.runningBase||st.secSec[activeSec]||0;runStart=st.runningStart;
+  }else{
+    delete st.runningSec;delete st.runningStart;delete st.runningBase;
+  }
+  refresh();renderTimers();
+}
+function block(){
+  if(activeSec)syncActive();
+  var c=collect(),l=[];
+  l.push("TEST: "+TEST+" | VERSION: "+VER);
+  if(NQ>0){var m=[];for(var n=1;n<=NQ;n++){m.push(n+"-"+(c.mcq[n]||"blank"))}l.push("MCQ: "+m.join(", "));}
+  SAQ.forEach(function(id){["a","b","c"].forEach(function(p){l.push(id+p+": "+(c.saq[id+p].trim()||"(blank)").replace(/\n+/g," / "))})});
+  ESS.forEach(function(id){l.push(id+": "+(c.essay[id].trim()||"(blank)"))});
+  var tm=[];Object.keys(LIMITS).forEach(function(sec){tm.push(sec.toUpperCase()+"="+Math.round((st.secSec[sec]||0)/60)+"/"+LIMITS[sec]+"m")});
+  l.push("SECTION_TIME: "+tm.join(", "));
+  return l.join("\n\n");
+}
+function copyAll(){
+  var txt=block(),o=el("out");o.value=txt;o.style.display="block";
+  function fallback(){
+    o.focus();o.select();
+    try{
+      if(document.execCommand("copy")){el("status").textContent="Copied! Paste into an email or chat. Your answers stay visible below.";return}
+    }catch(e){}
+    el("status").textContent="Select the text below and press Ctrl/Cmd+C, then paste into an email or chat.";
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(function(){el("status").textContent="Copied! Paste into an email or chat. Your answers stay visible below."},fallback);
+  }else{fallback()}
+}
+function emailAll(){
+  var txt=block(),o=el("out");o.value=txt;o.style.display="block";
+  var subj=encodeURIComponent(document.title+" — Student Answers");
+  var body=encodeURIComponent(txt);
+  window.location.href="mailto:?subject="+subj+"&body="+body;
+  el("status").textContent="Opening your email app with answers pre-filled. (Full text is also shown below as backup.)";
+}
+document.addEventListener("change",function(e){
+  if(e.target.matches('input[type=radio]')){startSec("mcq");persist()}
+  if(e.target.id==="strict-mode"){st.strict=e.target.checked;save(st);renderTimers()}
+});
+document.addEventListener("input",function(e){
+  if(e.target.matches("textarea.ans")){
+    var sec=e.target.closest("section[data-sec]");
+    if(sec)startSec(sec.getAttribute("data-sec"));
+    persist();
+  }
+});
+document.addEventListener("click",function(e){
+  var b=e.target.closest(".clear");
+  if(b){var n=b.getAttribute("data-q");document.querySelectorAll('input[name="q'+n+'"]').forEach(function(r){r.checked=false});persist();return}
+  var tb=e.target.closest(".tbtn[data-sec]");
+  if(tb){var sec=tb.getAttribute("data-sec");if(activeSec===sec)pauseSec();else startSec(sec)}
+});
+if(el("pause-all"))el("pause-all").addEventListener("click",function(){
+  if(activeSec)pauseSec("Timer paused & progress saved — safe to close and resume later.");
+});
+document.addEventListener("visibilitychange",function(){
+  if(document.hidden && activeSec)pauseSec();
+});
+window.addEventListener("pagehide",function(){if(activeSec){syncActive();save(st)}});
+window.addEventListener("scroll",scheduleRender,{passive:true});
+window.addEventListener("touchmove",scheduleRender,{passive:true});
+el("copy").addEventListener("click",copyAll);
+if(el("email"))el("email").addEventListener("click",emailAll);
+el("show").addEventListener("click",function(){var o=el("out");o.value=block();o.style.display="block";o.focus();o.select()});
+setInterval(function(){
+  if(!activeSec)return;
+  syncActive();
+  renderTimers();
+  var now=Date.now();
+  if(now-lastSaveAt>=5000){save(st);lastSaveAt=now}
+},250);
+restore();
+})();
+</script>
+</body></html>

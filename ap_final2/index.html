@@ -140,9 +140,29 @@ var st=load();
 if(!st.secSec)st.secSec={};
 if(typeof st.strict!=="boolean")st.strict=false;
 var activeSec=null,runStart=0,runBase=0,lastSaveAt=0,lastActAt=Date.now(),rafPending=false;
+var SILENT=!document.getElementById("pause-all");
 function el(i){return document.getElementById(i)}
 function words(t){var m=(t||"").trim().match(/\S+/g);return m?m.length:0}
 function fmt(sec){var neg=sec<0,a=Math.abs(Math.round(sec)),m=Math.floor(a/60),s=a%60;return (neg?"-":"")+m+":"+(s<10?"0":"")+s}
+function fmtClock(ms){var d=new Date(ms),h=d.getHours(),m=d.getMinutes();return (h<10?"0":"")+h+":"+(m<10?"0":"")+m}
+function visibleSec(){
+  var secs=document.querySelectorAll("section[data-sec]"),best=null,mid=window.innerHeight*0.35;
+  secs.forEach(function(s){
+    var r=s.getBoundingClientRect();
+    if(r.top<=mid && r.bottom>=60)best=s.getAttribute("data-sec");
+  });
+  if(!best&&secs.length)best=secs[0].getAttribute("data-sec");
+  return best;
+}
+function markActivity(preferSec){
+  var now=Date.now();
+  lastActAt=now;
+  if(!st.startedAt){st.startedAt=now;save(st);}
+  if(SILENT){
+    var sec=preferSec||visibleSec();
+    if(sec&&LIMITS[sec])startSec(sec);
+  }
+}
 function currentUsed(sec){
   if(activeSec===sec)return runBase+(Date.now()-runStart)/1000;
   return st.secSec[sec]||0;
@@ -248,13 +268,14 @@ function restore(){
 }
 function block(){
   if(activeSec)syncActive();
-  var c=collect(),l=[];
+  var c=collect(),l=[],now=Date.now();
   l.push("TEST: "+TEST+" | VERSION: "+VER);
   if(NQ>0){var m=[];for(var n=1;n<=NQ;n++){m.push(n+"-"+(c.mcq[n]||"blank"))}l.push("MCQ: "+m.join(", "));}
   SAQ.forEach(function(id){["a","b","c"].forEach(function(p){l.push(id+p+": "+(c.saq[id+p].trim()||"(blank)").replace(/\n+/g," / "))})});
   ESS.forEach(function(id){l.push(id+": "+(c.essay[id].trim()||"(blank)"))});
   var tm=[];Object.keys(LIMITS).forEach(function(sec){tm.push(sec.toUpperCase()+"="+Math.round((st.secSec[sec]||0)/60)+"/"+LIMITS[sec]+"m")});
-  l.push("SECTION_TIME: "+tm.join(", "));
+  var wall=st.startedAt?(" | WALL="+Math.round((now-st.startedAt)/60000)+"m ("+fmtClock(st.startedAt)+"-"+fmtClock(now)+")"):"";
+  l.push("SECTION_TIME: "+tm.join(", ")+wall);
   return l.join("\n\n");
 }
 function copyAll(){
@@ -278,18 +299,21 @@ function emailAll(){
   el("status").textContent="Opening your email app with answers pre-filled. (Full text is also shown below as backup.)";
 }
 document.addEventListener("change",function(e){
-  lastActAt=Date.now();
-  if(e.target.matches('input[type=radio]')){startSec("mcq");persist()}
+  if(e.target.matches('input[type=radio]')){markActivity("mcq");persist()}
   if(e.target.id==="strict-mode"){st.strict=e.target.checked;save(st);renderTimers()}
 });
 document.addEventListener("input",function(e){
-  lastActAt=Date.now();
   if(e.target.matches("textarea.ans")){
     var sec=e.target.closest("section[data-sec]");
-    if(sec)startSec(sec.getAttribute("data-sec"));
+    markActivity(sec?sec.getAttribute("data-sec"):null);
     persist();
   }
 });
+document.addEventListener("pointerdown",function(e){
+  var sec=e.target.closest&&e.target.closest("section[data-sec]");
+  markActivity(sec?sec.getAttribute("data-sec"):null);
+},{passive:true});
+document.addEventListener("keydown",function(){markActivity()},{passive:true});
 document.addEventListener("click",function(e){
   var b=e.target.closest(".clear");
   if(b){var n=b.getAttribute("data-q");document.querySelectorAll('input[name="q'+n+'"]').forEach(function(r){r.checked=false});persist();return}
@@ -303,15 +327,15 @@ document.addEventListener("visibilitychange",function(){
   if(document.hidden && activeSec)pauseSec();
 });
 window.addEventListener("pagehide",function(){if(activeSec){syncActive();save(st)}});
-window.addEventListener("scroll",scheduleRender,{passive:true});
-window.addEventListener("touchmove",scheduleRender,{passive:true});
+window.addEventListener("scroll",function(){markActivity();scheduleRender()},{passive:true});
+window.addEventListener("touchmove",function(){markActivity();scheduleRender()},{passive:true});
 el("copy").addEventListener("click",copyAll);
 if(el("email"))el("email").addEventListener("click",emailAll);
 el("show").addEventListener("click",function(){var o=el("out");o.value=block();o.style.display="block";o.focus();o.select()});
 setInterval(function(){
   if(!activeSec)return;
   var now=Date.now();
-  if(now-lastActAt>=180000){pauseSec();return}
+  if(now-lastActAt>=900000){pauseSec();return}
   syncActive();
   renderTimers();
   if(now-lastSaveAt>=5000){save(st);lastSaveAt=now}
